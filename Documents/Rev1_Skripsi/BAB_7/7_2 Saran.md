@@ -1,13 +1,12 @@
 ## 7.2 Saran
 
-<!-- Kerangka Subbab 7.2:
-Rumuskan saran teknis dan konseptual yang konkret untuk pengembangan lanjutan sistem Brawijaya Corpora Project dan penelitian berikutnya:
-1. **Eksplorasi Pembobotan Fusi Adaptif (*Query-Adaptive Hybrid Search*):**
-   - Mengatasi keterbatasan bobot $\alpha$ statis dan *lexical noise amplification* normalisasi Min-Max dengan meneliti mekanisme *query-adaptive fusion* (mengatur bobot $\alpha$ secara dinamis berdasarkan karakteristik kueri—misalnya kueri *Exact term* vs *Conceptual*) atau metode fusi berbasis peringkat seperti *Reciprocal Rank Fusion* (RRF).
-2. **Integrasi *Two-Stage Retrieval* dengan *Cross-Encoder Reranking*:**
-   - Menguji penambahan tahap *reranking* (misalnya `BAAI/bge-reranker-v2-m3`) di atas Top-K kandidat guna menekan kasus difusi asosiasi sekunder dan ambiguitas entitas domain budaya serupa.
-3. **Optimasi Inferensi Produksi untuk Model Semantik:**
-   - Menerapkan *query embedding caching*, *request batching*, atau akselerasi model (ONNX Runtime / kuantisasi INT8/FP16) agar *throughput* layanan BGE-M3 melampaui batas ~5 QPS saat menghadapi beban pengguna konkuren.
-4. **Perluasan Korpus, *Stemming*/Pembersihan Leksikon, dan Pencarian Multimodal:**
-   - Memperbaiki kesalahan ketik (*typo*) pada entri korpus (seperti pada kasus *Jimat klontongan*), menambahkan variasi kueri dialek lokal Jawa Timur (Arekan, Mataraman, Madura, Osing, Tengger), serta memperluas arsitektur `pgvector` ke pencarian multimodal (gambar, audio, video, dan model 3D) pada Brawijaya Corpora Project.
--->
+Berdasarkan temuan empiris, analisis kesalahan, dan batasan sistem yang ditemukan selama penelitian, beberapa saran teknis dan konseptual yang dapat ditindaklanjuti untuk pengembangan lanjutan Brawijaya Corpora Project maupun penelitian berikutnya adalah sebagai berikut:
+
+1. **Eksplorasi Pembobotan Fusi Adaptif (*Query-Adaptive Hybrid Search*):**  
+   Penelitian selanjutnya disarankan mengembangkan mekanisme penentuan bobot fusi $\alpha$ secara dinamis berdasarkan karakteristik atau tingkat keyakinan leksikal tiap kueri (Posokhov et al., 2026), sehingga bobot *sparse* hanya diperkuat saat terdapat kecocokan istilah daerah spesifik (*Exact term* dan *Mixed*) dan otomatis diredam pada kueri deskriptif (*Conceptual*). Selain itu, perlu diteliti penggunaan teknik fusi berbasis peringkat seperti *Reciprocal Rank Fusion* (RRF) untuk menghindari efek amplifikasi derau leksikal yang timbul pada normalisasi Min-Max.
+2. **Integrasi *Two-Stage Retrieval* dengan *Cross-Encoder Reranking*:**  
+   Untuk mengatasi kasus difusi asosiasi sekunder pada istilah budaya berdefinisi terkait maupun ambiguitas antar-entitas dalam satu domain kisah (seperti pada kasus `Q-069`), disarankan menguji arsitektur *two-stage retrieval* dengan menambahkan model *cross-encoder reranker* multibahasa (misalnya `BAAI/bge-reranker-v2-m3`) di atas himpunan kandidat Top-K guna mempertajam urutan peringkat akhir.
+3. **Optimasi Inferensi Produksi untuk Layanan Semantik:**  
+   Mengingat *throughput* BGE-M3 pada eksekusi sekuensial berada pada kisaran **5,04 QPS**, implementasi di lingkungan produksi berskala besar perlu dilengkapi mekanisme *query embedding caching* untuk kueri populer, *request batching*, serta konversi atau kuantisasi model inferensi (seperti ONNX Runtime, FP16, atau INT8) guna menekan latensi sekaligus mengurangi beban CPU dan memori server.
+4. **Pembersihan Korpus, *Stemming*, Pengayaan Dialek, dan Ekspansi Multimodal:**  
+   Pada sisi kurasi data Brawijaya Corpora, perlu dilakukan perbaikan kesalahan ketik (*typo*) pada entri leksikon (seperti kata *"scared"* pada definisi `Jimat klontongan` yang seharusnya *"sacred"*), penerapan *stemming*/*lemmatization* apabila mempertahankan jalur leksikal, serta penambahan dataset evaluasi yang mencakup kueri dalam variasi dialek daerah Jawa Timur (*Arekan*, *Mataraman*, *Madura*, *Osing*, dan *Tengger*). Selain itu, pemanfaatan ekstensi `pgvector` pada PostgreSQL 16 sebaiknya diperluas ke depannya untuk mendukung pencarian aset budaya multimodal (gambar, audio, video, dan model 3D) dalam satu ekosistem basis data terpadu.

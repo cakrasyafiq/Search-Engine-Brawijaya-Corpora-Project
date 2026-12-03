@@ -1,0 +1,3 @@
+# BAB V IMPLEMENTASI
+
+Bab V ini membahas implementasi perangkat lunak dari seluruh tahapan eksperimen yang telah dirancang dan dimanualisasikan pada Bab IV menggunakan bahasa pemrograman Python 3.11 serta basis data PostgreSQL 16 dengan ekstensi `pgvector`. Pembahasan disusun secara modular mengikuti alur *pipeline* sistem, dimulai dari *dataset preprocessing* pada Subbab 5.1, *data indexing* untuk BM25 pada Subbab 5.2, *data embedding* menggunakan model `BAAI/bge-m3` dan indeks HNSW pada Subbab 5.3, mekanisme pengujian sistem beserta pemantauan beban komputasi pada Subbab 5.4, hingga implementasi evaluasi metrik *information retrieval* serta pencatatan hasil pada Subbab 5.5.

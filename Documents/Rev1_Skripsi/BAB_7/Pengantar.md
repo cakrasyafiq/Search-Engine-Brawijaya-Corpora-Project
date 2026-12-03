@@ -1,0 +1,3 @@
+# BAB VII PENUTUP
+
+Bab VII ini merupakan bagian penutup dari laporan skripsi yang merangkum kesimpulan menyeluruh berdasarkan hasil penelitian dan pembahasan pada Bab VI, serta merumuskan saran-saran strategis bagi penelitian lanjutan dan pengembangan sistem Brawijaya Corpora Project di masa mendatang. Kesimpulan pada Subbab 7.1 disusun secara ringkas, tegas, dan berbasis data empiris guna menjawab seluruh rumusan masalah penelitian secara berurutan tanpa memunculkan interpretasi baru di luar temuan eksperimen. Selanjutnya, Subbab 7.2 menyajikan saran teknis dan konseptual yang konkret, realistis, dan relevan dengan temuan serta keterbatasan penelitian.

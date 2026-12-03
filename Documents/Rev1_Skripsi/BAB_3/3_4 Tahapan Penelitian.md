@@ -8,19 +8,12 @@ config:
   look: classic
 ---
 flowchart TD
-    A["1. Studi Literatur"] --> B["2. Pengumpulan Dataset"]
-    B --> C["3. Dataset Preprocessing"]
-    C --> D["4. Pembuatan Evaluation Dataset"]
-    D --> E["5. Pengujian"]
-
-    F --> G["7. Kesimpulan & Saran"]
-    E --> E1["BM25"]
-    E --> E2["BGE-M3"]
-
-    E --> E3["Hybrid Retrieval"]
-    E1 --> F["6. Evaluasi & Analisis Hasil Uji"]
-    E2 --> F
-    E3 --> F
+    A["Studi Literatur"] --> B["Pengumpulan Dataset"]
+    B --> C["Dataset Preprocessing"]
+    C --> D["Pembuatan Evaluation Dataset"]
+    D --> E["Pengujian"]
+    F --> G["Kesimpulan & Saran"]
+    E --> F["Evaluasi & Analisis Hasil Uji"]
 ```
 
 Secara garis besar, tahapan penelitian diawali dengan studi literatur untuk memperoleh landasan teori terkait algoritma dan teknologi *information retrieval*. Tahap kedua adalah pengumpulan dataset leksikon dari repositori Brawijaya Corpora Project. Data mentah tersebut selanjutnya diproses pada tahap *dataset preprocessing* melalui pembentukan teks dokumen, pembuatan indeks BM25, serta proses *document embedding* menggunakan BGE-M3. Tahap berikutnya adalah pembuatan dataset evaluasi yang mencakup penyusunan kueri uji beserta *ground truth* relevansi yang dipisahkan menjadi *validation set* dan *test set*. Pada tahap pengujian, dilakukan evaluasi pencarian terhadap metode BM25, BGE-M3, dan *hybrid retrieval*, termasuk optimasi parameter bobot $\alpha$ pada *validation set*. Hasil pengujian kemudian dievaluasi dan dianalisis menggunakan metrik *retrieval effectiveness* dan *computational cost*. Rangkaian penelitian diakhiri dengan penarikan kesimpulan dan pemberian saran.
@@ -29,11 +22,8 @@ Penjelasan ringkas untuk masing-masing tahapan diuraikan pada subbab-subbab beri
 
 ### 3.4.1 Studi Literatur
 
-Studi literatur dilakukan dengan mempelajari teori, konsep dasar, dan penelitian terdahulu yang relevan dengan bidang *information retrieval*. Kajian difokuskan pada:
-1. Pendekatan *keyword-based retrieval* menggunakan algoritma BM25 (*Best Matching 25*) serta pemahaman keterbatasan leksikal berupa *vocabulary mismatch*;
-2. Pendekatan *dense semantic retrieval* berbasis representasi vektor kontinu, arsitektur model BAAI/bge-m3, dan perhitungan jarak kemiripan kosinus (*cosine similarity*);
-3. Pendekatan *hybrid retrieval* yang menggabungkan skor leksikal dan semantik menggunakan fusi skor terbobot (*weighted score fusion*) serta fungsi normalisasi Min-Max;
-4. Kerangka evaluasi baku sistem temu balik informasi untuk menilai kualitas hasil penelusuran (*retrieval effectiveness*) dan efisiensi beban komputasi (*computational cost*).
+Studi literatur dilakukan dengan mempelajari berbagai penelitian dan sumber ilmiah yang berkaitan dengan permasalahan dan metode yang digunakan. Kajian difokuskan pada konsep information retrieval dan tiga pendekatan utama yang dibandingkan, yaitu keyword-based retrieval menggunakan metode BM25, serta pendekatan dense retrieval yang mencakup representasi teks dalam bentuk dense vector, text embedding menggunakan model BGE-M3, dan pengukuran kemiripan semantik dengan cosine similarity.
+Untuk pendekatan hybrid retrieval, studi literatur mencakup mekanisme penggabungan hasil sparse retrieval dan dense retrieval, normalisasi skor menggunakan Min-Max Normalization, serta teknik weighted score fusion. Selain itu, konsep evaluasi sistem information retrieval turut dipelajari guna menentukan metrik yang sesuai dalam membandingkan kualitas hasil pencarian dan kebutuhan komputasi dari setiap metode.
 
 ### 3.4.2 Pengumpulan Dataset
 
@@ -41,41 +31,7 @@ Dataset penelitian diperoleh dari data tekstual leksikon budaya pada repositori 
 
 ### 3.4.3 Dataset Preprocessing
 
-Tahap *dataset preprocessing* bertujuan untuk menyiapkan data mentah korpus leksikon dari berkas `Lexicon.csv` (169 entri) agar dapat diindeks dan diproses oleh metode *sparse retrieval* (BM25) maupun *dense retrieval* (BGE-M3). Alur proses *dataset preprocessing* ditunjukkan pada diagram alir (*flowchart*) berikut:
-
-```mermaid
----
-config:
-  look: classic
----
-flowchart TD
-    A["START"] --> B["Raw lexicon dataset"]
-    B --> C[("Seeding Tabel PostgreSQL")]
-
-    C --> D1["Atribute Selection"]
-    D1 --> D2["Text Normalization & Tokenization"]
-    D2 --> D3["Pembuatan Inverted Index Okapi BM25"]
-    D3 --> D4[("Simpan Cache Indeks")]
-    D4 --> F["END"]
-
-    C --> E1["Batch Encoding Model BAAI/bge-m3"]
-    E1 --> E2[("Simpan ke Kolom pgvector")]
-    E2 --> E3[("Bangun Indeks HNSW")]
-    E3 --> F
-```
-
-Berdasarkan diagram alir di atas, proses dimulai dari *raw lexicon dataset* (`Lexicon.csv`, sebanyak 169 entri) yang kemudian dimuat ke dalam basis data melalui tahap *Seeding Tabel PostgreSQL* ke tabel `lexicons` disertai pembersihan spasi, konversi tipe data, dan deduplikasi `Term`. Setelah data tersimpan pada PostgreSQL, korpus diproses melalui dua jalur paralel hingga mencapai tahap akhir (*END*):
-
-1. **Jalur *Sparse Retrieval* (Okapi BM25)**:
-   - ***Attribute Selection***: Memilih delapan atribut teks yang relevan untuk pembobotan *multi-field* tanpa menyertakan atribut `etymology` guna menghindari derau (*noise*) lintas bahasa.
-   - ***Text Normalization & Tokenization***: Melakukan normalisasi teks menjadi huruf kecil (*lowercase*) dan penghapusan diakritik (Unicode NFKD), kemudian melakukan tokenisasi yang disertai ekspansi kata majemuk berpenghubung.
-   - **Pembuatan *Inverted Index* Okapi BM25**: Mengonstruksi *in-memory inverted index* berbasis algoritma Okapi BM25 ($k_1 = 1{,}5$, $b = 0{,}75$).
-   - **Simpan *Cache* Indeks**: Menyimpan hasil konstruksi indeks ke dalam berkas *cache* (`bm25_index.pkl`) agar dapat dimuat langsung pada tahap pengujian.
-
-2. **Jalur *Dense Retrieval* (BGE-M3)**:
-   - ***Batch Encoding* Model `BAAI/bge-m3`**: Memformat atribut relevan tiap leksikon menjadi dokumen teks terstruktur dan melakukan *batch encoding* (`batch_size = 16`) menggunakan model `BAAI/bge-m3` untuk menghasilkan vektor padat (*dense vector*) berdimensi 1024 yang ternormalisasi L2.
-   - **Simpan ke Kolom `pgvector`**: Menyimpan seluruh vektor *embedding* hasil *encoding* ke dalam kolom bertipe `pgvector` pada PostgreSQL.
-   - **Bangun Indeks HNSW**: Membangun indeks *Hierarchical Navigable Small World* (HNSW) menggunakan metrik kemiripan kosinus (`vector_cosine_ops`) guna mendukung pencarian vektor yang efisien.
+*Dataset preprocessing* merupakan tahap penyiapan dan pembersihan data mentah korpus leksikon (`Lexicon.csv` yang berisi 169 entri) sebelum diproses ke dalam sistem *information retrieval*. Tahap ini bertujuan untuk memastikan konsistensi struktur atribut, keterbacaan teks, serta kesiapan data agar dapat dimuat ke dalam basis data dan diolah secara akurat oleh jalur *keyword-based retrieval* (BM25) maupun *dense retrieval* (BGE-M3). Proses persiapan data pada tahap ini mencakup pemuatan dan penyeragaman data ke repositori basis data, seleksi atribut tekstual yang relevan, pembersihan karakter maupun pemformatan teks terstruktur, serta penyiapan representasi dokumen yang seragam untuk tahapan pengindeksan dan *embedding* pada tahap eksperimen berikutnya.
 
 ### 3.4.4 Pembuatan Dataset Evaluasi (*Evaluation Dataset*)
 
@@ -108,27 +64,27 @@ config:
   look: classic
 ---
 flowchart TD
-    V[("Validation Set (15 Kueri: 5 Conceptual, 5 Exact Term, 5 Mixed)")] --> G["Grid Search Bobot alpha [0.0..1.0, step 0.05] (Min-Max + Weighted Fusion)"]
-    G --> A["Penentuan alpha Optimal (alpha=1.0) & Pembanding (alpha=0.60)"]
+    V[("Validation Set")] --> G["Grid Search Bobot alpha"]
+    G --> A["Penentuan alpha Optimal"]
 
-    T[("Test Set (60 Kueri: 20 Conceptual, 20 Exact Term, 20 Mixed)")] --> B1["BCP Lexical Search Baseline (Eksternal, k=5)"]
-    T --> W["Warmup Query (Eliminasi Cold-Start Metode Lokal)"]
+    T[("Test Set")] --> B1["BCP Lexical Search Baseline"]
+    T --> W["Warmup Query"]
 
-    W --> M1["Okapi BM25"]
-    W --> M2["BGE-M3 (Dense Vector)"]
-    W --> M3["Hybrid Retrieval (alpha=1.0 & alpha=0.60)"]
+    W --> M1["BM25"]
+    W --> M2["BGE-M3"]
+    W --> M3["Hybrid Retrieval"]
     A --> M3
 
-    B1 --> IR["Evaluasi Metrik IR (NDCG@5, MRR, Precision@5, Recall@5)"]
+    B1 --> IR["Evaluasi Metrik IR"]
     M1 --> IR
     M2 --> IR
     M3 --> IR
 
-    M1 --> RC["ResourceMonitor (Latensi/QPS, CPU, GPU VRAM, RAM RSS, Disk)"]
+    M1 --> RC["ResourceMonitor"]
     M2 --> RC
     M3 --> RC
 
-    IR --> R["Laporan Hasil Uji Komparatif"]
+    IR --> R["Hasil Uji"]
     RC --> R
 ```
 

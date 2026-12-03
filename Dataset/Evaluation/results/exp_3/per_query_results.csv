@@ -39,26 +39,26 @@ BCP Lexical Search (Baseline),Q-047,Exact term,Ngalam,Kera Ngalam; Ngalam,0.4,1.
 BCP Lexical Search (Baseline),Q-048,Exact term,Saron,Demung; Gamelan; Peking; Saron; Slenthem,0.8,1.0,1.0,0.6969,
 BCP Lexical Search (Baseline),Q-049,Exact term,Karawitan,Gendhing; Gerong; Karawitan; Sindhen,0.8,1.0,1.0,0.7808,
 BCP Lexical Search (Baseline),Q-050,Exact term,Slendro,Pelog; Selompret; Slendro,0.6,1.0,1.0,0.7579,
-BCP Lexical Search (Baseline),Q-051,Hybrid,mortar and pestle,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-052,Hybrid,greet dance,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-053,Hybrid,tiger crawl stance,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-054,Hybrid,riddle in karo ritual,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-055,Hybrid,largest instrument with bars and mallet,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-056,Hybrid,wooden beam in javanese house ceiling,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-057,Hybrid,bamboo carrier for kasada offerings,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-058,Hybrid,small banana leaf box for offerings,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-059,Hybrid,sacred smoke burner in tengger ritual,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-061,Hybrid,bamboo horse toy in reog,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-063,Hybrid,reog woodwind horn instrument,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-064,Hybrid,music rhythm evaluation in reog dance,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-065,Hybrid,water vessel by house doorway,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-066,Hybrid,cooking area in javanese house,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-067,Hybrid,woven bamboo room divider,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-069,Hybrid,red mask villain king in panji story,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-072,Hybrid,hand drum leading gamelan tempo,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-073,Hybrid,large hanging gong ending gamelan cycle,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-074,Hybrid,bowed string instrument in karawitan,,0.0,0.0,0.0,0.0,
-BCP Lexical Search (Baseline),Q-075,Hybrid,bamboo wind flute in gamelan,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-051,Mixed,mortar and pestle,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-052,Mixed,greet dance,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-053,Mixed,tiger crawl stance,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-054,Mixed,riddle in karo ritual,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-055,Mixed,largest instrument with bars and mallet,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-056,Mixed,wooden beam in javanese house ceiling,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-057,Mixed,bamboo carrier for kasada offerings,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-058,Mixed,small banana leaf box for offerings,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-059,Mixed,sacred smoke burner in tengger ritual,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-061,Mixed,bamboo horse toy in reog,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-063,Mixed,reog woodwind horn instrument,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-064,Mixed,music rhythm evaluation in reog dance,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-065,Mixed,water vessel by house doorway,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-066,Mixed,cooking area in javanese house,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-067,Mixed,woven bamboo room divider,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-069,Mixed,red mask villain king in panji story,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-072,Mixed,hand drum leading gamelan tempo,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-073,Mixed,large hanging gong ending gamelan cycle,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-074,Mixed,bowed string instrument in karawitan,,0.0,0.0,0.0,0.0,
+BCP Lexical Search (Baseline),Q-075,Mixed,bamboo wind flute in gamelan,,0.0,0.0,0.0,0.0,
 BM25,Q-002,Conceptual,peacekeeping ritual,Pujan; Kasada; Legèn; Tugur; Kasa,0.0,0.0,0.0,0.0,0.214
 BM25,Q-003,Conceptual,Sacred site in the mountains,Karo; Poten; Unan-unan; Padepokan; Ontokusumo,0.4,0.6667,1.0,0.7003,0.62
 BM25,Q-005,Conceptual,the nation in reog lore,Jathil; Reog Wengker; Reog Festival; Reog Obyok; Reog Bantarangin,0.4,0.5,0.5,0.2231,0.545
@@ -99,26 +99,26 @@ BM25,Q-047,Exact term,Ngalam,Ngalam; Kera Ngalam; Boso Walikan,0.4,1.0,1.0,1.0,0
 BM25,Q-048,Exact term,Saron,Saron; Peking; Gamelan; Demung; Slenthem,0.8,1.0,1.0,0.9752,0.022
 BM25,Q-049,Exact term,Karawitan,Karawitan; Sindhen; Gerong; Gendhing,0.8,1.0,1.0,1.0,0.02
 BM25,Q-050,Exact term,Slendro,Slendro; Selompret; Pelog; Gamelan Jawa,0.6,1.0,1.0,1.0,0.019
-BM25,Q-051,Hybrid,mortar and pestle,Alu; Lumpang; Borèh; Tata Krama; Nglabur,0.4,1.0,1.0,1.0,0.698
-BM25,Q-052,Hybrid,greet dance,Beskalan; Sodoran; Kertijaya; Jathil; Wirama,0.2,0.5,1.0,0.8262,0.07
-BM25,Q-053,Hybrid,tiger crawl stance,Brangkangan; Dadak Merak; Bapang,0.4,0.6667,1.0,0.879,0.023
-BM25,Q-054,Hybrid,riddle in karo ritual,Tugur; Karo; Cangkriman; Sajeng; Kertijaya,0.8,1.0,1.0,0.7273,0.459
-BM25,Q-055,Hybrid,largest instrument with bars and mallet,Demung; Saron; Rancak; Selompret; Gambang,0.4,0.5,1.0,0.796,0.596
-BM25,Q-056,Hybrid,wooden beam in javanese house ceiling,Gimbal; Pengeret; Blandar Penirat; Dodok Besi; Molo,0.8,1.0,0.5,0.6542,0.577
-BM25,Q-057,Hybrid,bamboo carrier for kasada offerings,Kasada; Tampah; Ongkek; Ancak; Poten,0.8,1.0,1.0,0.7273,0.319
-BM25,Q-058,Hybrid,small banana leaf box for offerings,Takir; Pasung; Siter; Tlotok; Walagara,0.4,0.5,1.0,0.796,0.314
-BM25,Q-059,Hybrid,sacred smoke burner in tengger ritual,Prapèn; Tugur; Mekakat; Ontokusumo; Walagara,0.2,0.25,1.0,0.6577,0.576
-BM25,Q-061,Hybrid,bamboo horse toy in reog,Eblek; Reog Bantarangin; Gemblak; Reog Wengker; Reog Festival,0.4,0.5,1.0,0.7673,0.544
-BM25,Q-063,Hybrid,reog woodwind horn instrument,Selompret; Rancak; Reog Wengker; Gamelan Jawa; Reog Festival,0.2,0.25,1.0,0.6577,0.126
-BM25,Q-064,Hybrid,music rhythm evaluation in reog dance,Wirama; Wiraga; Wirasa; Reog Ponorogo; Karawitan,0.8,1.0,1.0,1.0,0.539
-BM25,Q-065,Hybrid,water vessel by house doorway,Padasan; Lanting; Genthong; Poten; Laweh,0.6,1.0,1.0,1.0,0.254
-BM25,Q-066,Hybrid,cooking area in javanese house,Pawon; Buritan; Dingkel; Laweh; Tumang,0.8,1.0,1.0,0.9465,0.529
-BM25,Q-067,Hybrid,woven bamboo room divider,Gedhek; Tampah; Eblek; Ancak; Mandi,0.2,0.3333,1.0,0.7262,0.081
-BM25,Q-069,Hybrid,red mask villain king in panji story,Topeng Klanasewandana; Klono Sewandono; Panji Asmarabangun; Dewi Sekartaji; Cerita Panji,0.6,0.75,1.0,0.719,0.53
-BM25,Q-072,Hybrid,hand drum leading gamelan tempo,Gamelan Malangan; Gamelan Jawa; Kendhang; Wirama; Gamelan,0.6,0.75,1.0,0.6864,0.116
-BM25,Q-073,Hybrid,large hanging gong ending gamelan cycle,Gong ageng; Kempul; Kenong; Kethuk; Gamelan Jawa,0.8,1.0,1.0,1.0,0.192
-BM25,Q-074,Hybrid,bowed string instrument in karawitan,Gamelan Jawa; Karawitan; Selompret; Gerong; Rebab,0.6,0.75,1.0,0.612,0.51
-BM25,Q-075,Hybrid,bamboo wind flute in gamelan,Gamelan Jawa; Suling; Selompret; Gamelan Malangan; Gamelan,0.6,1.0,1.0,0.8213,0.544
+BM25,Q-051,Mixed,mortar and pestle,Alu; Lumpang; Borèh; Tata Krama; Nglabur,0.4,1.0,1.0,1.0,0.698
+BM25,Q-052,Mixed,greet dance,Beskalan; Sodoran; Kertijaya; Jathil; Wirama,0.2,0.5,1.0,0.8262,0.07
+BM25,Q-053,Mixed,tiger crawl stance,Brangkangan; Dadak Merak; Bapang,0.4,0.6667,1.0,0.879,0.023
+BM25,Q-054,Mixed,riddle in karo ritual,Tugur; Karo; Cangkriman; Sajeng; Kertijaya,0.8,1.0,1.0,0.7273,0.459
+BM25,Q-055,Mixed,largest instrument with bars and mallet,Demung; Saron; Rancak; Selompret; Gambang,0.4,0.5,1.0,0.796,0.596
+BM25,Q-056,Mixed,wooden beam in javanese house ceiling,Gimbal; Pengeret; Blandar Penirat; Dodok Besi; Molo,0.8,1.0,0.5,0.6542,0.577
+BM25,Q-057,Mixed,bamboo carrier for kasada offerings,Kasada; Tampah; Ongkek; Ancak; Poten,0.8,1.0,1.0,0.7273,0.319
+BM25,Q-058,Mixed,small banana leaf box for offerings,Takir; Pasung; Siter; Tlotok; Walagara,0.4,0.5,1.0,0.796,0.314
+BM25,Q-059,Mixed,sacred smoke burner in tengger ritual,Prapèn; Tugur; Mekakat; Ontokusumo; Walagara,0.2,0.25,1.0,0.6577,0.576
+BM25,Q-061,Mixed,bamboo horse toy in reog,Eblek; Reog Bantarangin; Gemblak; Reog Wengker; Reog Festival,0.4,0.5,1.0,0.7673,0.544
+BM25,Q-063,Mixed,reog woodwind horn instrument,Selompret; Rancak; Reog Wengker; Gamelan Jawa; Reog Festival,0.2,0.25,1.0,0.6577,0.126
+BM25,Q-064,Mixed,music rhythm evaluation in reog dance,Wirama; Wiraga; Wirasa; Reog Ponorogo; Karawitan,0.8,1.0,1.0,1.0,0.539
+BM25,Q-065,Mixed,water vessel by house doorway,Padasan; Lanting; Genthong; Poten; Laweh,0.6,1.0,1.0,1.0,0.254
+BM25,Q-066,Mixed,cooking area in javanese house,Pawon; Buritan; Dingkel; Laweh; Tumang,0.8,1.0,1.0,0.9465,0.529
+BM25,Q-067,Mixed,woven bamboo room divider,Gedhek; Tampah; Eblek; Ancak; Mandi,0.2,0.3333,1.0,0.7262,0.081
+BM25,Q-069,Mixed,red mask villain king in panji story,Topeng Klanasewandana; Klono Sewandono; Panji Asmarabangun; Dewi Sekartaji; Cerita Panji,0.6,0.75,1.0,0.719,0.53
+BM25,Q-072,Mixed,hand drum leading gamelan tempo,Gamelan Malangan; Gamelan Jawa; Kendhang; Wirama; Gamelan,0.6,0.75,1.0,0.6864,0.116
+BM25,Q-073,Mixed,large hanging gong ending gamelan cycle,Gong ageng; Kempul; Kenong; Kethuk; Gamelan Jawa,0.8,1.0,1.0,1.0,0.192
+BM25,Q-074,Mixed,bowed string instrument in karawitan,Gamelan Jawa; Karawitan; Selompret; Gerong; Rebab,0.6,0.75,1.0,0.612,0.51
+BM25,Q-075,Mixed,bamboo wind flute in gamelan,Gamelan Jawa; Suling; Selompret; Gamelan Malangan; Gamelan,0.6,1.0,1.0,0.8213,0.544
 BGE-M3,Q-002,Conceptual,peacekeeping ritual,Slametan; Barikan; Mayu desa; Sayut; Prasen,0.6,1.0,1.0,0.8146,209.166
 BGE-M3,Q-003,Conceptual,Sacred site in the mountains,Poten; Unan-unan; Ontokusumo; Bau reksa; Barikan,0.2,0.3333,1.0,0.7262,238.037
 BGE-M3,Q-005,Conceptual,the nation in reog lore,Bantarangin; Reog Wengker; Reog Bantarangin; Reog Ponorogo; Jathil,0.6,0.75,1.0,0.9056,220.462
@@ -159,26 +159,26 @@ BGE-M3,Q-047,Exact term,Ngalam,Ngalam; Kera Ngalam; Pengrawit; Boso Walikan; Puj
 BGE-M3,Q-048,Exact term,Saron,Saron; Peking; Demung; Slametan; Rumah Srotong,0.6,0.75,1.0,0.9056,163.436
 BGE-M3,Q-049,Exact term,Karawitan,Karawitan; Gendhing; Gerong; Brangkangan; Sindhen,0.8,1.0,1.0,0.9904,191.742
 BGE-M3,Q-050,Exact term,Slendro,Slendro; Selompret; Pelog; Klono Sewandono; Slenthem,0.6,1.0,1.0,1.0,158.113
-BGE-M3,Q-051,Hybrid,mortar and pestle,Alu; Lumpang; Kowen; Siter; Nagel,0.4,1.0,1.0,1.0,226.579
-BGE-M3,Q-052,Hybrid,greet dance,Beskalan; Edrek; Gandrung; Brangkangan; Gemblak,0.2,0.5,1.0,0.8262,234.938
-BGE-M3,Q-053,Hybrid,tiger crawl stance,Brangkangan; Edrek; Jathil; Tuwuh; Dadak Merak,0.4,0.6667,1.0,0.8199,204.913
-BGE-M3,Q-054,Hybrid,riddle in karo ritual,Karo; Cangkriman; Kertijaya; Jimat klontongan; Tugur,0.6,0.75,0.5,0.6094,190.149
-BGE-M3,Q-055,Hybrid,largest instrument with bars and mallet,Demung; Selompret; Gambang; Saron; Gamelan Jawa,0.4,0.5,1.0,0.7521,212.48
-BGE-M3,Q-056,Hybrid,wooden beam in javanese house ceiling,Dodok Besi; Blandar Penirat; Pengeret; Molo; Sunduk,0.8,1.0,1.0,1.0,232.971
-BGE-M3,Q-057,Hybrid,bamboo carrier for kasada offerings,Ongkek; Ancak; Pasung; Takir; Mandi,0.4,0.5,1.0,0.796,230.153
-BGE-M3,Q-058,Hybrid,small banana leaf box for offerings,Pasung; Takir; Ancak; Lincak; Lanting,0.6,0.75,1.0,0.7438,204.789
-BGE-M3,Q-059,Hybrid,sacred smoke burner in tengger ritual,Poten; Prapèn; Unan-unan; Tugur; Petra,0.4,0.5,1.0,0.6342,224.546
-BGE-M3,Q-061,Hybrid,bamboo horse toy in reog,Reog Bantarangin; Reog Wengker; Reog Ponorogo; Reog Obyok; Eblek,0.4,0.5,0.3333,0.364,203.734
-BGE-M3,Q-063,Hybrid,reog woodwind horn instrument,Selompret; Reog Wengker; Reog Obyok; Reog Ponorogo; Reog Festival,0.4,0.5,1.0,0.7521,215.705
-BGE-M3,Q-064,Hybrid,music rhythm evaluation in reog dance,Wirama; Wiraga; Wirasa; Reog Ponorogo; Reog Obyok,0.8,1.0,1.0,1.0,197.142
-BGE-M3,Q-065,Hybrid,water vessel by house doorway,Padasan; Genthong; Lanting; Pengeret; Bokor,0.6,1.0,1.0,1.0,214.106
-BGE-M3,Q-066,Hybrid,cooking area in javanese house,Pawon; Srawing; Buritan; Kowen; Lincak,0.2,0.25,1.0,0.6577,216.119
-BGE-M3,Q-067,Hybrid,woven bamboo room divider,Gedhek; Srawing; Dodok Besi; Usuk; Tampah,0.4,0.6667,1.0,0.879,221.053
-BGE-M3,Q-069,Hybrid,red mask villain king in panji story,Pujangga Anom; Topeng Klanasewandana; Cerita Panji; Panji Asmarabangun; Dadak Merak,0.4,0.5,0.5,0.2479,214.992
-BGE-M3,Q-072,Hybrid,hand drum leading gamelan tempo,Kendhang; Gamelan Jawa; Gamelan; Gamelan Malangan; Gender,0.6,0.75,1.0,0.8904,228.59
-BGE-M3,Q-073,Hybrid,large hanging gong ending gamelan cycle,Gong ageng; Kenong; Gamelan; Kempul; Gamelan Jawa,0.6,0.75,1.0,0.8904,238.728
-BGE-M3,Q-074,Hybrid,bowed string instrument in karawitan,Karawitan; Rebab; Bonang; Gamelan Jawa; Gendhing,0.6,0.75,1.0,0.7286,216.196
-BGE-M3,Q-075,Hybrid,bamboo wind flute in gamelan,Gamelan Jawa; Suling; Gamelan; Gambang; Selompret,0.6,1.0,1.0,0.7939,203.708
+BGE-M3,Q-051,Mixed,mortar and pestle,Alu; Lumpang; Kowen; Siter; Nagel,0.4,1.0,1.0,1.0,226.579
+BGE-M3,Q-052,Mixed,greet dance,Beskalan; Edrek; Gandrung; Brangkangan; Gemblak,0.2,0.5,1.0,0.8262,234.938
+BGE-M3,Q-053,Mixed,tiger crawl stance,Brangkangan; Edrek; Jathil; Tuwuh; Dadak Merak,0.4,0.6667,1.0,0.8199,204.913
+BGE-M3,Q-054,Mixed,riddle in karo ritual,Karo; Cangkriman; Kertijaya; Jimat klontongan; Tugur,0.6,0.75,0.5,0.6094,190.149
+BGE-M3,Q-055,Mixed,largest instrument with bars and mallet,Demung; Selompret; Gambang; Saron; Gamelan Jawa,0.4,0.5,1.0,0.7521,212.48
+BGE-M3,Q-056,Mixed,wooden beam in javanese house ceiling,Dodok Besi; Blandar Penirat; Pengeret; Molo; Sunduk,0.8,1.0,1.0,1.0,232.971
+BGE-M3,Q-057,Mixed,bamboo carrier for kasada offerings,Ongkek; Ancak; Pasung; Takir; Mandi,0.4,0.5,1.0,0.796,230.153
+BGE-M3,Q-058,Mixed,small banana leaf box for offerings,Pasung; Takir; Ancak; Lincak; Lanting,0.6,0.75,1.0,0.7438,204.789
+BGE-M3,Q-059,Mixed,sacred smoke burner in tengger ritual,Poten; Prapèn; Unan-unan; Tugur; Petra,0.4,0.5,1.0,0.6342,224.546
+BGE-M3,Q-061,Mixed,bamboo horse toy in reog,Reog Bantarangin; Reog Wengker; Reog Ponorogo; Reog Obyok; Eblek,0.4,0.5,0.3333,0.364,203.734
+BGE-M3,Q-063,Mixed,reog woodwind horn instrument,Selompret; Reog Wengker; Reog Obyok; Reog Ponorogo; Reog Festival,0.4,0.5,1.0,0.7521,215.705
+BGE-M3,Q-064,Mixed,music rhythm evaluation in reog dance,Wirama; Wiraga; Wirasa; Reog Ponorogo; Reog Obyok,0.8,1.0,1.0,1.0,197.142
+BGE-M3,Q-065,Mixed,water vessel by house doorway,Padasan; Genthong; Lanting; Pengeret; Bokor,0.6,1.0,1.0,1.0,214.106
+BGE-M3,Q-066,Mixed,cooking area in javanese house,Pawon; Srawing; Buritan; Kowen; Lincak,0.2,0.25,1.0,0.6577,216.119
+BGE-M3,Q-067,Mixed,woven bamboo room divider,Gedhek; Srawing; Dodok Besi; Usuk; Tampah,0.4,0.6667,1.0,0.879,221.053
+BGE-M3,Q-069,Mixed,red mask villain king in panji story,Pujangga Anom; Topeng Klanasewandana; Cerita Panji; Panji Asmarabangun; Dadak Merak,0.4,0.5,0.5,0.2479,214.992
+BGE-M3,Q-072,Mixed,hand drum leading gamelan tempo,Kendhang; Gamelan Jawa; Gamelan; Gamelan Malangan; Gender,0.6,0.75,1.0,0.8904,228.59
+BGE-M3,Q-073,Mixed,large hanging gong ending gamelan cycle,Gong ageng; Kenong; Gamelan; Kempul; Gamelan Jawa,0.6,0.75,1.0,0.8904,238.728
+BGE-M3,Q-074,Mixed,bowed string instrument in karawitan,Karawitan; Rebab; Bonang; Gamelan Jawa; Gendhing,0.6,0.75,1.0,0.7286,216.196
+BGE-M3,Q-075,Mixed,bamboo wind flute in gamelan,Gamelan Jawa; Suling; Gamelan; Gambang; Selompret,0.6,1.0,1.0,0.7939,203.708
 Hybrid Search (alpha=1.0),Q-002,Conceptual,peacekeeping ritual,Slametan; Barikan; Mayu desa; Sayut; Prasen,0.6,1.0,1.0,0.8146,206.287
 Hybrid Search (alpha=1.0),Q-003,Conceptual,Sacred site in the mountains,Poten; Unan-unan; Ontokusumo; Bau reksa; Barikan,0.2,0.3333,1.0,0.7262,228.235
 Hybrid Search (alpha=1.0),Q-005,Conceptual,the nation in reog lore,Bantarangin; Reog Wengker; Reog Bantarangin; Reog Ponorogo; Jathil,0.6,0.75,1.0,0.9056,233.179
@@ -219,26 +219,26 @@ Hybrid Search (alpha=1.0),Q-047,Exact term,Ngalam,Ngalam; Kera Ngalam; Pengrawit
 Hybrid Search (alpha=1.0),Q-048,Exact term,Saron,Saron; Peking; Demung; Slametan; Rumah Srotong,0.6,0.75,1.0,0.9056,281.296
 Hybrid Search (alpha=1.0),Q-049,Exact term,Karawitan,Karawitan; Gendhing; Gerong; Brangkangan; Sindhen,0.8,1.0,1.0,0.9904,175.102
 Hybrid Search (alpha=1.0),Q-050,Exact term,Slendro,Slendro; Selompret; Pelog; Klono Sewandono; Slenthem,0.6,1.0,1.0,1.0,220.508
-Hybrid Search (alpha=1.0),Q-051,Hybrid,mortar and pestle,Alu; Lumpang; Kowen; Siter; Nagel,0.4,1.0,1.0,1.0,212.262
-Hybrid Search (alpha=1.0),Q-052,Hybrid,greet dance,Beskalan; Edrek; Gandrung; Brangkangan; Gemblak,0.2,0.5,1.0,0.8262,224.909
-Hybrid Search (alpha=1.0),Q-053,Hybrid,tiger crawl stance,Brangkangan; Edrek; Jathil; Tuwuh; Dadak Merak,0.4,0.6667,1.0,0.8199,211.21
-Hybrid Search (alpha=1.0),Q-054,Hybrid,riddle in karo ritual,Karo; Cangkriman; Kertijaya; Jimat klontongan; Tugur,0.6,0.75,0.5,0.6094,210.64
-Hybrid Search (alpha=1.0),Q-055,Hybrid,largest instrument with bars and mallet,Demung; Selompret; Gambang; Saron; Gamelan Jawa,0.4,0.5,1.0,0.7521,175.835
-Hybrid Search (alpha=1.0),Q-056,Hybrid,wooden beam in javanese house ceiling,Dodok Besi; Blandar Penirat; Pengeret; Molo; Sunduk,0.8,1.0,1.0,1.0,237.57
-Hybrid Search (alpha=1.0),Q-057,Hybrid,bamboo carrier for kasada offerings,Ongkek; Ancak; Pasung; Takir; Mandi,0.4,0.5,1.0,0.796,226.201
-Hybrid Search (alpha=1.0),Q-058,Hybrid,small banana leaf box for offerings,Pasung; Takir; Ancak; Lincak; Lanting,0.6,0.75,1.0,0.7438,217.317
-Hybrid Search (alpha=1.0),Q-059,Hybrid,sacred smoke burner in tengger ritual,Poten; Prapèn; Unan-unan; Tugur; Petra,0.4,0.5,1.0,0.6342,239.224
-Hybrid Search (alpha=1.0),Q-061,Hybrid,bamboo horse toy in reog,Reog Bantarangin; Reog Wengker; Reog Ponorogo; Reog Obyok; Eblek,0.4,0.5,0.3333,0.364,223.592
-Hybrid Search (alpha=1.0),Q-063,Hybrid,reog woodwind horn instrument,Selompret; Reog Wengker; Reog Obyok; Reog Ponorogo; Reog Festival,0.4,0.5,1.0,0.7521,223.135
-Hybrid Search (alpha=1.0),Q-064,Hybrid,music rhythm evaluation in reog dance,Wirama; Wiraga; Wirasa; Reog Ponorogo; Reog Obyok,0.8,1.0,1.0,1.0,218.935
-Hybrid Search (alpha=1.0),Q-065,Hybrid,water vessel by house doorway,Padasan; Genthong; Lanting; Pengeret; Bokor,0.6,1.0,1.0,1.0,223.169
-Hybrid Search (alpha=1.0),Q-066,Hybrid,cooking area in javanese house,Pawon; Srawing; Buritan; Kowen; Lincak,0.2,0.25,1.0,0.6577,229.963
-Hybrid Search (alpha=1.0),Q-067,Hybrid,woven bamboo room divider,Gedhek; Srawing; Dodok Besi; Usuk; Tampah,0.4,0.6667,1.0,0.879,186.67
-Hybrid Search (alpha=1.0),Q-069,Hybrid,red mask villain king in panji story,Pujangga Anom; Topeng Klanasewandana; Cerita Panji; Panji Asmarabangun; Dadak Merak,0.4,0.5,0.5,0.2479,225.751
-Hybrid Search (alpha=1.0),Q-072,Hybrid,hand drum leading gamelan tempo,Kendhang; Gamelan Jawa; Gamelan; Gamelan Malangan; Gender,0.6,0.75,1.0,0.8904,232.945
-Hybrid Search (alpha=1.0),Q-073,Hybrid,large hanging gong ending gamelan cycle,Gong ageng; Kenong; Gamelan; Kempul; Gamelan Jawa,0.6,0.75,1.0,0.8904,224.04
-Hybrid Search (alpha=1.0),Q-074,Hybrid,bowed string instrument in karawitan,Karawitan; Rebab; Bonang; Gamelan Jawa; Gendhing,0.6,0.75,1.0,0.7286,218.202
-Hybrid Search (alpha=1.0),Q-075,Hybrid,bamboo wind flute in gamelan,Gamelan Jawa; Suling; Gamelan; Gambang; Selompret,0.6,1.0,1.0,0.7939,216.947
+Hybrid Search (alpha=1.0),Q-051,Mixed,mortar and pestle,Alu; Lumpang; Kowen; Siter; Nagel,0.4,1.0,1.0,1.0,212.262
+Hybrid Search (alpha=1.0),Q-052,Mixed,greet dance,Beskalan; Edrek; Gandrung; Brangkangan; Gemblak,0.2,0.5,1.0,0.8262,224.909
+Hybrid Search (alpha=1.0),Q-053,Mixed,tiger crawl stance,Brangkangan; Edrek; Jathil; Tuwuh; Dadak Merak,0.4,0.6667,1.0,0.8199,211.21
+Hybrid Search (alpha=1.0),Q-054,Mixed,riddle in karo ritual,Karo; Cangkriman; Kertijaya; Jimat klontongan; Tugur,0.6,0.75,0.5,0.6094,210.64
+Hybrid Search (alpha=1.0),Q-055,Mixed,largest instrument with bars and mallet,Demung; Selompret; Gambang; Saron; Gamelan Jawa,0.4,0.5,1.0,0.7521,175.835
+Hybrid Search (alpha=1.0),Q-056,Mixed,wooden beam in javanese house ceiling,Dodok Besi; Blandar Penirat; Pengeret; Molo; Sunduk,0.8,1.0,1.0,1.0,237.57
+Hybrid Search (alpha=1.0),Q-057,Mixed,bamboo carrier for kasada offerings,Ongkek; Ancak; Pasung; Takir; Mandi,0.4,0.5,1.0,0.796,226.201
+Hybrid Search (alpha=1.0),Q-058,Mixed,small banana leaf box for offerings,Pasung; Takir; Ancak; Lincak; Lanting,0.6,0.75,1.0,0.7438,217.317
+Hybrid Search (alpha=1.0),Q-059,Mixed,sacred smoke burner in tengger ritual,Poten; Prapèn; Unan-unan; Tugur; Petra,0.4,0.5,1.0,0.6342,239.224
+Hybrid Search (alpha=1.0),Q-061,Mixed,bamboo horse toy in reog,Reog Bantarangin; Reog Wengker; Reog Ponorogo; Reog Obyok; Eblek,0.4,0.5,0.3333,0.364,223.592
+Hybrid Search (alpha=1.0),Q-063,Mixed,reog woodwind horn instrument,Selompret; Reog Wengker; Reog Obyok; Reog Ponorogo; Reog Festival,0.4,0.5,1.0,0.7521,223.135
+Hybrid Search (alpha=1.0),Q-064,Mixed,music rhythm evaluation in reog dance,Wirama; Wiraga; Wirasa; Reog Ponorogo; Reog Obyok,0.8,1.0,1.0,1.0,218.935
+Hybrid Search (alpha=1.0),Q-065,Mixed,water vessel by house doorway,Padasan; Genthong; Lanting; Pengeret; Bokor,0.6,1.0,1.0,1.0,223.169
+Hybrid Search (alpha=1.0),Q-066,Mixed,cooking area in javanese house,Pawon; Srawing; Buritan; Kowen; Lincak,0.2,0.25,1.0,0.6577,229.963
+Hybrid Search (alpha=1.0),Q-067,Mixed,woven bamboo room divider,Gedhek; Srawing; Dodok Besi; Usuk; Tampah,0.4,0.6667,1.0,0.879,186.67
+Hybrid Search (alpha=1.0),Q-069,Mixed,red mask villain king in panji story,Pujangga Anom; Topeng Klanasewandana; Cerita Panji; Panji Asmarabangun; Dadak Merak,0.4,0.5,0.5,0.2479,225.751
+Hybrid Search (alpha=1.0),Q-072,Mixed,hand drum leading gamelan tempo,Kendhang; Gamelan Jawa; Gamelan; Gamelan Malangan; Gender,0.6,0.75,1.0,0.8904,232.945
+Hybrid Search (alpha=1.0),Q-073,Mixed,large hanging gong ending gamelan cycle,Gong ageng; Kenong; Gamelan; Kempul; Gamelan Jawa,0.6,0.75,1.0,0.8904,224.04
+Hybrid Search (alpha=1.0),Q-074,Mixed,bowed string instrument in karawitan,Karawitan; Rebab; Bonang; Gamelan Jawa; Gendhing,0.6,0.75,1.0,0.7286,218.202
+Hybrid Search (alpha=1.0),Q-075,Mixed,bamboo wind flute in gamelan,Gamelan Jawa; Suling; Gamelan; Gambang; Selompret,0.6,1.0,1.0,0.7939,216.947
 Hybrid Search (alpha=0.60),Q-002,Conceptual,peacekeeping ritual,Slametan; Barikan; Sayut; Mayu desa; Pujan,0.6,1.0,1.0,0.776,214.666
 Hybrid Search (alpha=0.60),Q-003,Conceptual,Sacred site in the mountains,Poten; Unan-unan; Ontokusumo; Karo; Ongkek,0.4,0.6667,1.0,0.8305,199.513
 Hybrid Search (alpha=0.60),Q-005,Conceptual,the nation in reog lore,Reog Wengker; Bantarangin; Jathil; Reog Bantarangin; Reog Ponorogo,0.6,0.75,1.0,0.7286,219.291
@@ -279,23 +279,23 @@ Hybrid Search (alpha=0.60),Q-047,Exact term,Ngalam,Ngalam; Kera Ngalam; Pengrawi
 Hybrid Search (alpha=0.60),Q-048,Exact term,Saron,Saron; Peking; Demung; Slametan; Rumah Srotong,0.6,0.75,1.0,0.9056,180.582
 Hybrid Search (alpha=0.60),Q-049,Exact term,Karawitan,Karawitan; Gendhing; Gerong; Brangkangan; Sindhen,0.8,1.0,1.0,0.9904,211.132
 Hybrid Search (alpha=0.60),Q-050,Exact term,Slendro,Slendro; Selompret; Pelog; Klono Sewandono; Slenthem,0.6,1.0,1.0,1.0,219.361
-Hybrid Search (alpha=0.60),Q-051,Hybrid,mortar and pestle,Alu; Lumpang; Kowen; Siter; Nagel,0.4,1.0,1.0,1.0,213.965
-Hybrid Search (alpha=0.60),Q-052,Hybrid,greet dance,Beskalan; Edrek; Gandrung; Brangkangan; Sodoran,0.2,0.5,1.0,0.8262,215.549
-Hybrid Search (alpha=0.60),Q-053,Hybrid,tiger crawl stance,Brangkangan; Dadak Merak; Edrek; Jathil; Tuwuh,0.4,0.6667,1.0,0.879,207.629
-Hybrid Search (alpha=0.60),Q-054,Hybrid,riddle in karo ritual,Karo; Tugur; Cangkriman; Kertijaya; Sodoran,0.6,0.75,0.5,0.5616,209.029
-Hybrid Search (alpha=0.60),Q-055,Hybrid,largest instrument with bars and mallet,Demung; Saron; Selompret; Gambang; Gamelan Jawa,0.4,0.5,1.0,0.796,209.046
-Hybrid Search (alpha=0.60),Q-056,Hybrid,wooden beam in javanese house ceiling,Pengeret; Dodok Besi; Blandar Penirat; Gimbal; Molo,0.8,1.0,1.0,0.8208,231.442
-Hybrid Search (alpha=0.60),Q-057,Hybrid,bamboo carrier for kasada offerings,Ongkek; Kasada; Ancak; Tampah; Mandi,0.6,0.75,1.0,0.9056,174.864
-Hybrid Search (alpha=0.60),Q-058,Hybrid,small banana leaf box for offerings,Takir; Pasung; Ancak; Bonang; Lincak,0.6,0.75,1.0,0.9056,217.947
-Hybrid Search (alpha=0.60),Q-059,Hybrid,sacred smoke burner in tengger ritual,Prapèn; Poten; Tugur; Unan-unan; Ontokusumo,0.4,0.5,1.0,0.796,223.824
-Hybrid Search (alpha=0.60),Q-061,Hybrid,bamboo horse toy in reog,Reog Bantarangin; Eblek; Reog Wengker; Reog Obyok; Reog Ponorogo,0.4,0.5,0.5,0.4997,223.402
-Hybrid Search (alpha=0.60),Q-063,Hybrid,reog woodwind horn instrument,Selompret; Reog Wengker; Reog Obyok; Reog Ponorogo; Reog Festival,0.4,0.5,1.0,0.7521,228.921
-Hybrid Search (alpha=0.60),Q-064,Hybrid,music rhythm evaluation in reog dance,Wirama; Wiraga; Wirasa; Reog Ponorogo; Reog Obyok,0.8,1.0,1.0,1.0,173.08
-Hybrid Search (alpha=0.60),Q-065,Hybrid,water vessel by house doorway,Padasan; Genthong; Lanting; Laweh; Prasen,0.6,1.0,1.0,1.0,218.497
-Hybrid Search (alpha=0.60),Q-066,Hybrid,cooking area in javanese house,Pawon; Buritan; Kowen; Srawing; Gedhek,0.2,0.25,1.0,0.6577,228.731
-Hybrid Search (alpha=0.60),Q-067,Hybrid,woven bamboo room divider,Gedhek; Tampah; Eblek; Mandi; Ancak,0.2,0.3333,1.0,0.7262,223.595
-Hybrid Search (alpha=0.60),Q-069,Hybrid,red mask villain king in panji story,Topeng Klanasewandana; Panji Asmarabangun; Pujangga Anom; Cerita Panji; Klono Sewandono,0.6,0.75,1.0,0.5681,237.484
-Hybrid Search (alpha=0.60),Q-072,Hybrid,hand drum leading gamelan tempo,Kendhang; Gamelan Jawa; Gamelan Malangan; Gamelan; Wirama,0.6,0.75,1.0,0.9056,233.763
-Hybrid Search (alpha=0.60),Q-073,Hybrid,large hanging gong ending gamelan cycle,Gong ageng; Kenong; Kempul; Gamelan; Gamelan Jawa,0.6,0.75,1.0,0.9056,170.65
-Hybrid Search (alpha=0.60),Q-074,Hybrid,bowed string instrument in karawitan,Karawitan; Gamelan Jawa; Rebab; Gendhing; Gerong,0.6,0.75,1.0,0.6864,258.295
-Hybrid Search (alpha=0.60),Q-075,Hybrid,bamboo wind flute in gamelan,Gamelan Jawa; Suling; Selompret; Gamelan; Gamelan Malangan,0.6,1.0,1.0,0.8213,221.222
+Hybrid Search (alpha=0.60),Q-051,Mixed,mortar and pestle,Alu; Lumpang; Kowen; Siter; Nagel,0.4,1.0,1.0,1.0,213.965
+Hybrid Search (alpha=0.60),Q-052,Mixed,greet dance,Beskalan; Edrek; Gandrung; Brangkangan; Sodoran,0.2,0.5,1.0,0.8262,215.549
+Hybrid Search (alpha=0.60),Q-053,Mixed,tiger crawl stance,Brangkangan; Dadak Merak; Edrek; Jathil; Tuwuh,0.4,0.6667,1.0,0.879,207.629
+Hybrid Search (alpha=0.60),Q-054,Mixed,riddle in karo ritual,Karo; Tugur; Cangkriman; Kertijaya; Sodoran,0.6,0.75,0.5,0.5616,209.029
+Hybrid Search (alpha=0.60),Q-055,Mixed,largest instrument with bars and mallet,Demung; Saron; Selompret; Gambang; Gamelan Jawa,0.4,0.5,1.0,0.796,209.046
+Hybrid Search (alpha=0.60),Q-056,Mixed,wooden beam in javanese house ceiling,Pengeret; Dodok Besi; Blandar Penirat; Gimbal; Molo,0.8,1.0,1.0,0.8208,231.442
+Hybrid Search (alpha=0.60),Q-057,Mixed,bamboo carrier for kasada offerings,Ongkek; Kasada; Ancak; Tampah; Mandi,0.6,0.75,1.0,0.9056,174.864
+Hybrid Search (alpha=0.60),Q-058,Mixed,small banana leaf box for offerings,Takir; Pasung; Ancak; Bonang; Lincak,0.6,0.75,1.0,0.9056,217.947
+Hybrid Search (alpha=0.60),Q-059,Mixed,sacred smoke burner in tengger ritual,Prapèn; Poten; Tugur; Unan-unan; Ontokusumo,0.4,0.5,1.0,0.796,223.824
+Hybrid Search (alpha=0.60),Q-061,Mixed,bamboo horse toy in reog,Reog Bantarangin; Eblek; Reog Wengker; Reog Obyok; Reog Ponorogo,0.4,0.5,0.5,0.4997,223.402
+Hybrid Search (alpha=0.60),Q-063,Mixed,reog woodwind horn instrument,Selompret; Reog Wengker; Reog Obyok; Reog Ponorogo; Reog Festival,0.4,0.5,1.0,0.7521,228.921
+Hybrid Search (alpha=0.60),Q-064,Mixed,music rhythm evaluation in reog dance,Wirama; Wiraga; Wirasa; Reog Ponorogo; Reog Obyok,0.8,1.0,1.0,1.0,173.08
+Hybrid Search (alpha=0.60),Q-065,Mixed,water vessel by house doorway,Padasan; Genthong; Lanting; Laweh; Prasen,0.6,1.0,1.0,1.0,218.497
+Hybrid Search (alpha=0.60),Q-066,Mixed,cooking area in javanese house,Pawon; Buritan; Kowen; Srawing; Gedhek,0.2,0.25,1.0,0.6577,228.731
+Hybrid Search (alpha=0.60),Q-067,Mixed,woven bamboo room divider,Gedhek; Tampah; Eblek; Mandi; Ancak,0.2,0.3333,1.0,0.7262,223.595
+Hybrid Search (alpha=0.60),Q-069,Mixed,red mask villain king in panji story,Topeng Klanasewandana; Panji Asmarabangun; Pujangga Anom; Cerita Panji; Klono Sewandono,0.6,0.75,1.0,0.5681,237.484
+Hybrid Search (alpha=0.60),Q-072,Mixed,hand drum leading gamelan tempo,Kendhang; Gamelan Jawa; Gamelan Malangan; Gamelan; Wirama,0.6,0.75,1.0,0.9056,233.763
+Hybrid Search (alpha=0.60),Q-073,Mixed,large hanging gong ending gamelan cycle,Gong ageng; Kenong; Kempul; Gamelan; Gamelan Jawa,0.6,0.75,1.0,0.9056,170.65
+Hybrid Search (alpha=0.60),Q-074,Mixed,bowed string instrument in karawitan,Karawitan; Gamelan Jawa; Rebab; Gendhing; Gerong,0.6,0.75,1.0,0.6864,258.295
+Hybrid Search (alpha=0.60),Q-075,Mixed,bamboo wind flute in gamelan,Gamelan Jawa; Suling; Selompret; Gamelan; Gamelan Malangan,0.6,1.0,1.0,0.8213,221.222

@@ -1,6 +1,6 @@
 ## 4.1 Hasil Penentuan Parameter $\alpha$ Optimal
 
-Penentuan bobot parameter fusi $\alpha$ optimal pada *hybrid retrieval* dilakukan pada *validation set* (**15 kueri**: 5 *conceptual*, 5 *exact term*, dan 5 *hybrid*, total **51 pasangan relevansi**) pada kedalaman peringkat $k = 5$ untuk variasi $\alpha \in [0{,}00, 1{,}00]$ dengan interval **$0{,}05$** ($w_{\text{dense}} = \alpha$ untuk BGE-M3 dan $w_{\text{sparse}} = 1 - \alpha$ untuk BM25). Hasil evaluasi dari **21 konfigurasi** nilai $\alpha$ disajikan pada Tabel 4.1 dan divisualisasikan pada Gambar 4.1.
+Penentuan bobot parameter fusi $\alpha$ optimal pada *hybrid retrieval* dilakukan pada *validation set* (**15 kueri**: 5 *conceptual*, 5 *exact term*, dan 5 *mixed*, total **51 pasangan relevansi**) pada kedalaman peringkat $k = 5$ untuk variasi $\alpha \in [0{,}00, 1{,}00]$ dengan interval **$0{,}05$** ($w_{\text{dense}} = \alpha$ untuk BGE-M3 dan $w_{\text{sparse}} = 1 - \alpha$ untuk BM25). Hasil evaluasi dari **21 konfigurasi** nilai $\alpha$ disajikan pada Tabel 4.1 dan divisualisasikan pada Gambar 4.1.
 
 Tabel 4.1 Perbandingan Skor Evaluasi *Validation Set* terhadap Variasi Parameter $\alpha$ ($k = 5$)
 

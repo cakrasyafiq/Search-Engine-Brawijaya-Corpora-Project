@@ -17,10 +17,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.44,
       "exact_recall": 0.6833,
-      "hybrid_ndcg": 0.7844,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7844,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -39,10 +39,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.6,
       "exact_recall": 1.0,
-      "hybrid_ndcg": 0.792,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.792,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -61,10 +61,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.6,
       "exact_recall": 1.0,
-      "hybrid_ndcg": 0.7951,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7951,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -83,10 +83,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.8181,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.64,
-      "hybrid_recall": 0.8,
+      "mixed_ndcg": 0.8181,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.64,
+      "mixed_recall": 0.8,
       "k": 5
     },
     {
@@ -105,10 +105,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.82,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.64,
-      "hybrid_recall": 0.8,
+      "mixed_ndcg": 0.82,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.64,
+      "mixed_recall": 0.8,
       "k": 5
     },
     {
@@ -127,10 +127,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.8372,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.64,
-      "hybrid_recall": 0.8,
+      "mixed_ndcg": 0.8372,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.64,
+      "mixed_recall": 0.8,
       "k": 5
     },
     {
@@ -149,10 +149,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.8372,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.64,
-      "hybrid_recall": 0.8,
+      "mixed_ndcg": 0.8372,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.64,
+      "mixed_recall": 0.8,
       "k": 5
     },
     {
@@ -171,10 +171,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.8372,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.64,
-      "hybrid_recall": 0.8,
+      "mixed_ndcg": 0.8372,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.64,
+      "mixed_recall": 0.8,
       "k": 5
     },
     {
@@ -193,10 +193,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.8372,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.64,
-      "hybrid_recall": 0.8,
+      "mixed_ndcg": 0.8372,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.64,
+      "mixed_recall": 0.8,
       "k": 5
     },
     {
@@ -215,10 +215,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.8372,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.64,
-      "hybrid_recall": 0.8,
+      "mixed_ndcg": 0.8372,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.64,
+      "mixed_recall": 0.8,
       "k": 5
     },
     {
@@ -237,10 +237,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.8342,
-      "hybrid_mrr": 1.0,
-      "hybrid_precision": 0.64,
-      "hybrid_recall": 0.8,
+      "mixed_ndcg": 0.8342,
+      "mixed_mrr": 1.0,
+      "mixed_precision": 0.64,
+      "mixed_recall": 0.8,
       "k": 5
     },
     {
@@ -259,10 +259,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.7895,
-      "hybrid_mrr": 0.9,
-      "hybrid_precision": 0.64,
-      "hybrid_recall": 0.8,
+      "mixed_ndcg": 0.7895,
+      "mixed_mrr": 0.9,
+      "mixed_precision": 0.64,
+      "mixed_recall": 0.8,
       "k": 5
     },
     {
@@ -281,10 +281,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.7756,
-      "hybrid_mrr": 0.9,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7756,
+      "mixed_mrr": 0.9,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -303,10 +303,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.7756,
-      "hybrid_mrr": 0.9,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7756,
+      "mixed_mrr": 0.9,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -325,10 +325,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.7756,
-      "hybrid_mrr": 0.9,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7756,
+      "mixed_mrr": 0.9,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -347,10 +347,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.7756,
-      "hybrid_mrr": 0.9,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7756,
+      "mixed_mrr": 0.9,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -369,10 +369,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.7756,
-      "hybrid_mrr": 0.9,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7756,
+      "mixed_mrr": 0.9,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -391,10 +391,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.7725,
-      "hybrid_mrr": 0.9,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7725,
+      "mixed_mrr": 0.9,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -413,10 +413,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.7591,
-      "hybrid_mrr": 0.9,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7591,
+      "mixed_mrr": 0.9,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -435,10 +435,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.7915,
-      "hybrid_mrr": 0.9,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7915,
+      "mixed_mrr": 0.9,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     },
     {
@@ -457,10 +457,10 @@
       "exact_mrr": 1.0,
       "exact_precision": 0.56,
       "exact_recall": 0.95,
-      "hybrid_ndcg": 0.7915,
-      "hybrid_mrr": 0.9,
-      "hybrid_precision": 0.6,
-      "hybrid_recall": 0.75,
+      "mixed_ndcg": 0.7915,
+      "mixed_mrr": 0.9,
+      "mixed_precision": 0.6,
+      "mixed_recall": 0.75,
       "k": 5
     }
   ]

@@ -11,8 +11,8 @@ This benchmark evaluates search architectures to determine the optimal upgrade p
 ### Key Evaluation Parameters
 - **Rank Depth ($k$)**: 5
 - **Dataset Split**: Stratified 80% Test / 20% Validation grouped by `Query_id` with equal query type distribution.
-  - **Validation Set (20%)**: 15 queries (5 Conceptual, 5 Exact term, 5 Hybrid) used for $\alpha$ tuning.
-  - **Test Set (80%)**: 60 queries (20 Conceptual, 20 Exact term, 20 Hybrid) used for final benchmarking.
+  - **Validation Set (20%)**: 15 queries (5 Conceptual, 5 Exact term, 5 Mixed) used for $\alpha$ tuning.
+  - **Test Set (80%)**: 60 queries (20 Conceptual, 20 Exact term, 20 Mixed) used for final benchmarking.
 - **Optimal Alpha Factor**: $\alpha = 1.0$ ($w_{\text{dense}} = 1.0$, $w_{\text{sparse}} = 0.0$).
 
 ---
@@ -32,9 +32,9 @@ This benchmark evaluates search architectures to determine the optimal upgrade p
 > [!NOTE]
 > **Term Normalization Transparency**: BCP Lexical Search scores are reported above with standard case and diacritic normalization (accounting for minor orthographic variations in the BCP output: Q-028 `Prapen` vs `Prapèn`, Q-029 `Jimat Klontongan` vs `Jimat klontongan`). Under strict character-exact matching without normalization, BCP Lexical Search achieves **NDCG@5: 0.2546**, **MRR: 0.3250**, **Precision@5: 0.1567**, and **Recall@5: 0.2625**.
 
-### 2.2 Segmented Performance: Conceptual vs Exact Term vs Hybrid Queries
+### 2.2 Segmented Performance: Conceptual vs Exact Term vs Mixed Queries
 
-| Search Method | Conceptual NDCG@5 | Conceptual MRR | Exact Term NDCG@5 | Exact Term MRR | Hybrid NDCG@5 | Hybrid MRR |
+| Search Method | Conceptual NDCG@5 | Conceptual MRR | Exact Term NDCG@5 | Exact Term MRR | Mixed NDCG@5 | Mixed MRR |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **BCP Lexical Search (Baseline)** | 0.0000 | 0.0000 | 0.7767 | 0.9750 | 0.0000 | 0.0000 |
 | **BM25** | 0.3409 | 0.4350 | 0.9828 | 1.0000 | 0.8000 | 0.9750 |
@@ -44,7 +44,7 @@ This benchmark evaluates search architectures to determine the optimal upgrade p
 
 ### 2.3 Relative Performance Gains vs BCP Baseline
 
-| Proposed Search Method | Overall NDCG Gain | Overall MRR Gain | Conceptual NDCG Gain | Exact Term NDCG Gain | Hybrid NDCG Gain | Latency Profile |
+| Proposed Search Method | Overall NDCG Gain | Overall MRR Gain | Conceptual NDCG Gain | Exact Term NDCG Gain | Mixed NDCG Gain | Latency Profile |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **BM25** | **+173.4%** (+0.4490) | **+147.2%** (+0.4783) | **+0.3409** *(from 0.0)* | **+26.5%** (+0.2061) | **+0.8000** *(from 0.0)* | 0.22 ms |
 | **BGE-M3** | **+218.2%** (+0.5650) | **+192.7%** (+0.6264) | **+0.8010** *(from 0.0)* | **+16.1%** (+0.1249) | **+0.7693** *(from 0.0)* | 198.24 ms |
@@ -92,7 +92,7 @@ This benchmark evaluates search architectures to determine the optimal upgrade p
 The validation set was used to evaluate $\alpha \in [0.0, 1.0]$.
 Optimal alpha determined: **$\alpha = 1.0$**.
 
-| Alpha (Dense Weight) | Sparse Weight | Val NDCG@5 | Val MRR | Val P@5 | Val R@5 | Conc NDCG@5 | Exact NDCG@5 | Hybrid NDCG@5 |
+| Alpha (Dense Weight) | Sparse Weight | Val NDCG@5 | Val MRR | Val P@5 | Val R@5 | Conc NDCG@5 | Exact NDCG@5 | Mixed NDCG@5 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 0.00 | 1.00 | 0.6434 | 0.7911 | 0.4133 | 0.5833 | 0.3100 | 0.8360 | 0.7844 |
 | 0.05 | 0.95 | 0.7245 | 0.8133 | 0.4800 | 0.7056 | 0.3995 | 0.9821 | 0.7920 |
@@ -126,7 +126,7 @@ Optimal alpha determined: **$\alpha = 1.0$**.
   - However, on **Conceptual queries** (descriptive paraphrases without exact token overlap), BM25 suffers from vocabulary mismatch.
 
 - **Dense BGE-M3 Strengths & Weaknesses**:
-  - BGE-M3 captures semantic intent exceptionally well, excelling on **Conceptual** and **Hybrid** queries where lexical keywords are absent or partial.
+  - BGE-M3 captures semantic intent exceptionally well, excelling on **Conceptual** and **Mixed** queries where lexical keywords are absent or partial.
   - Its computational cost is higher due to Transformer forward passes and ~4.25 GB model footprint.
 
 - **Hybrid Search Synergy**:

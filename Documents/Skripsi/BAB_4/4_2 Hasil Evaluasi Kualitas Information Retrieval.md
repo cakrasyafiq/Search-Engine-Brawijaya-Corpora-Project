@@ -1,6 +1,6 @@
 ## 4.2 Hasil Evaluasi Kualitas *Information Retrieval* (*Test Set*)
 
-Evaluasi kualitas temu balik informasi dilaksanakan pada *test set* independen yang terdiri atas **60 kueri uji unik** (**20 kueri *conceptual***, **20 kueri *exact term***, dan **20 kueri *hybrid***, total **199 pasangan relevansi**) pada kedalaman peringkat $k = 5$. Pengujian mencakup *BCP Lexical Search* (*baseline* eksternal), *Okapi BM25*, *BGE-M3*, serta *Hybrid Retrieval* pada $\alpha = 1{,}00$ dan konfigurasi pembanding $\alpha = 0{,}60$.
+Evaluasi kualitas temu balik informasi dilaksanakan pada *test set* independen yang terdiri atas **60 kueri uji unik** (**20 kueri *conceptual***, **20 kueri *exact term***, dan **20 kueri *mixed***, total **199 pasangan relevansi**) pada kedalaman peringkat $k = 5$. Pengujian mencakup *BCP Lexical Search* (*baseline* eksternal), *Okapi BM25*, *BGE-M3*, serta *Hybrid Retrieval* pada $\alpha = 1{,}00$ dan konfigurasi pembanding $\alpha = 0{,}60$.
 
 ### 4.2.1 Data Perbandingan Metrik Efektivitas Antarmetode
 
@@ -20,7 +20,7 @@ Berdasarkan data pada Tabel 4.2, **BGE-M3** dan ***Hybrid Retrieval* ($\alpha = 
 
 ### 4.2.2 Hasil Evaluasi Berdasarkan Kategori Karakteristik Kueri
 
-Hasil pengujian berdasarkan tiga kategori kueri pada *test set*—yaitu **kueri *exact term*** (20 kueri istilah leksikon langsung), **kueri *conceptual*** (20 kueri deskriptif konseptual berbahasa Inggris), dan **kueri *hybrid*** (20 kueri deskriptif yang memadukan konsep dengan kata kunci kontekstual)—disajikan pada Tabel 4.3. Pada pencocokan karakter ketat tanpa normalisasi kapitalisasi dan diakritik, skor *BCP Lexical Search* pada segmen *exact term* tercatat sebesar Precision@5 = **0,4700**, Recall@5 = **0,7875**, MRR = **0,9750**, dan NDCG@5 = **0,7637**, sedangkan seluruh metrik segmen *conceptual* maupun *hybrid* tetap bernilai **0,0000**.
+Hasil pengujian berdasarkan tiga kategori kueri pada *test set*—yaitu **kueri *exact term*** (20 kueri istilah leksikon langsung), **kueri *conceptual*** (20 kueri deskriptif konseptual berbahasa Inggris), dan **kueri *mixed*** (20 kueri deskriptif yang memadukan konsep dengan kata kunci kontekstual)—disajikan pada Tabel 4.3. Pada pencocokan karakter ketat tanpa normalisasi kapitalisasi dan diakritik, skor *BCP Lexical Search* pada segmen *exact term* tercatat sebesar Precision@5 = **0,4700**, Recall@5 = **0,7875**, MRR = **0,9750**, dan NDCG@5 = **0,7637**, sedangkan seluruh metrik segmen *conceptual* maupun *mixed* tetap bernilai **0,0000**.
 
 Tabel 4.3 Perbandingan Performa Metode Berdasarkan Kategori Kueri Uji ($k = 5$)
 
@@ -36,7 +36,7 @@ Tabel 4.3 Perbandingan Performa Metode Berdasarkan Kategori Kueri Uji ($k = 5$)
 | | BGE-M3 (*Dense Retrieval*) | **0,4100** | **0,6500** | **0,9750** | **0,8010** |
 | | *Hybrid Retrieval* ($\alpha = 1{,}00$) | **0,4100** | **0,6500** | **0,9750** | **0,8010** |
 | | *Hybrid Retrieval* ($\alpha = 0{,}60$) | 0,3900 | 0,6208 | 0,8833 | 0,7142 |
-| ***Hybrid*** (20 kueri) | *BCP Lexical Search* (*Baseline*) | 0,0000 | 0,0000 | 0,0000 | 0,0000 |
+| ***Mixed*** (20 kueri) | *BCP Lexical Search* (*Baseline*) | 0,0000 | 0,0000 | 0,0000 | 0,0000 |
 | | BM25 (*Sparse Retrieval*) | **0,5300** | **0,7375** | **0,9750** | 0,8000 |
 | | BGE-M3 (*Dense Retrieval*) | 0,4900 | 0,6917 | 0,9167 | 0,7693 |
 | | *Hybrid Retrieval* ($\alpha = 1{,}00$) | 0,4900 | 0,6917 | 0,9167 | 0,7693 |
@@ -50,5 +50,5 @@ Berdasarkan data pada Tabel 4.3, pola performa tiap kategori kueri terurai sebag
 2. **Segmen Kueri *Conceptual* (20 kueri):**  
    **BGE-M3** dan ***Hybrid Retrieval* ($\alpha = 1{,}00$)** meraih skor tertinggi secara bersama (NDCG@5 = **0,8010**; MRR = **0,9750**; Precision@5 = **0,4100**; Recall@5 = **0,6500**) dengan keberhasilan mengembalikan dokumen relevan pada seluruh 20 kueri (0 kegagalan total) dan menempatkan 19 kueri pada peringkat ke-1. ***Hybrid Retrieval* ($\alpha = 0{,}60$)** menyusul dengan NDCG@5 = **0,7142** dan MRR = **0,8833** (17 kueri di peringkat ke-1 dan 1 kueri gagal mengembalikan dokumen relevan), diikuti oleh **BM25** dengan NDCG@5 = **0,3409** dan MRR = **0,4350** (7 kueri di peringkat ke-1 dan 8 kueri bernilai NDCG@5 = 0,0000), sedangkan ***BCP Lexical Search*** memperoleh **0,0000** pada seluruh metrik karena 19 kueri menghasilkan respons kosong dan 1 kueri mengembalikan hasil tidak relevan.
 
-3. **Segmen Kueri *Hybrid* (20 kueri):**  
-   ***Hybrid Retrieval* ($\alpha = 0{,}60$)** memperoleh skor NDCG@5 tertinggi sebesar **0,8007** (MRR = **0,9500**; Precision@5 = **0,5000**; Recall@5 = **0,7000**, dengan 18 kueri pada peringkat ke-1). **BM25** menyusul sangat ketat dengan NDCG@5 sebesar **0,8000** serta mencatat MRR (**0,9750**; 19 kueri di peringkat ke-1), Precision@5 (**0,5300**), dan Recall@5 (**0,7375**) tertinggi pada segmen ini. Selanjutnya, **BGE-M3** dan ***Hybrid Retrieval* ($\alpha = 1{,}00$)** memperoleh NDCG@5 = **0,7693** dan MRR = **0,9167** (17 kueri di peringkat ke-1). Sementara itu, ***BCP Lexical Search*** kembali memperoleh **0,0000** pada seluruh metrik karena seluruh 20 kueri *hybrid* menghasilkan respons kosong.
+3. **Segmen Kueri *Mixed* (20 kueri):**  
+   ***Hybrid Retrieval* ($\alpha = 0{,}60$)** memperoleh skor NDCG@5 tertinggi sebesar **0,8007** (MRR = **0,9500**; Precision@5 = **0,5000**; Recall@5 = **0,7000**, dengan 18 kueri pada peringkat ke-1). **BM25** menyusul sangat ketat dengan NDCG@5 sebesar **0,8000** serta mencatat MRR (**0,9750**; 19 kueri di peringkat ke-1), Precision@5 (**0,5300**), dan Recall@5 (**0,7375**) tertinggi pada segmen ini. Selanjutnya, **BGE-M3** dan ***Hybrid Retrieval* ($\alpha = 1{,}00$)** memperoleh NDCG@5 = **0,7693** dan MRR = **0,9167** (17 kueri di peringkat ke-1). Sementara itu, ***BCP Lexical Search*** kembali memperoleh **0,0000** pada seluruh metrik karena seluruh 20 kueri *mixed* menghasilkan respons kosong.

@@ -94,10 +94,7 @@ Selanjutnya, seluruh 60 kueri *test set* (20 *Conceptual*, 20 *Exact term*, dan 
 
 ### 3.4.6 Evaluasi dan Analisis Hasil Uji
 
-Hasil keluaran pengujian dianalisis secara kuantitatif dan komparatif melalui dua aspek evaluasi:
-1. **Evaluasi Efektivitas (*Retrieval Effectiveness*)**: Menghitung skor performa penelusuran terhadap *ground truth* menggunakan metrik Precision@K, Recall@K, Mean Reciprocal Rank (MRR), dan Normalized Discounted Cumulative Gain (NDCG@K).
-2. **Evaluasi Efisiensi Komputasi (*Computational Cost*)**: Menganalisis latensi respons sistem, konsumsi memori, dan efisiensi penyimpanan dari masing-masing pendekatan.
-3. **Analisis Komparatif dan Identifikasi Kasus**: Membandingkan keunggulan dan kelemahan antarmetode dalam menangani fenomena *vocabulary mismatch*, efektivitas fusi skor pada *hybrid retrieval*, melakukan analisis kesalahan (*error analysis*) terhadap kueri yang gagal, serta menganalisis *trade-off* antara akurasi temu balik dan biaya komputasi yang dibutuhkan.
+Evaluasi dan analisis hasil uji merupakan tahap pengolahan, pengukuran, serta penafsiran secara kuantitatif dan komparatif terhadap seluruh data keluaran dari pengujian *BCP Lexical Search*, BM25, BGE-M3, dan *hybrid retrieval*. Tahap ini bertujuan untuk menilai efektivitas temu balik informasi (*retrieval effectiveness*) terhadap *ground truth* menggunakan metrik Precision@K, Recall@K, *Mean Reciprocal Rank* (MRR), dan *Normalized Discounted Cumulative Gain* (NDCG@K), sekaligus mengukur beban komputasi (*computational cost*) meliputi latensi respons, konsumsi memori, utilisasi sumber daya pemrosesan, serta kebutuhan ruang penyimpanan pada tiap metode. Selain itu, tahap ini juga bertujuan mengidentifikasi keunggulan dan kelemahan antarmetode dalam menangani fenomena *vocabulary mismatch*, menelaah efektivitas fusi skor *hybrid retrieval*, menelusuri kasus kegagalan (*error analysis*), serta menganalisis *trade-off* antara kualitas akurasi dan biaya komputasi sebagai dasar empiris perumusan rekomendasi metode terbaik bagi sistem Brawijaya Corpora.
 
 ### 3.4.7 Penarikan Kesimpulan dan Saran
 

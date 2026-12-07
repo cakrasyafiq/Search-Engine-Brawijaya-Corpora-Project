@@ -79,9 +79,9 @@ class SemanticService:
             db.commit()
 ```
 
-### 5.3.3 Pembangunan Indeks HNSW pada `pgvector` dan Skrip CLI
+### 5.3.3 Pembuatan Indeks HNSW pada `pgvector` dan Skrip CLI
 
-Tepat setelah seluruh vektor 1024 dimensi tersimpan di tabel `lexicons`, metode `generate_embeddings` mendeteksi dialek basis data PostgreSQL dan mengeksekusi pernyataan DDL untuk membentuk indeks graf HNSW (`lexicon_embedding_hnsw_idx`) dengan operator jarak kosinus `vector_cosine_ops` (Liu et al., 2026):
+Setelah seluruh vektor 1024 dimensi berhasil disimpan ke dalam tabel `lexicons`, metode `generate_embeddings` memeriksa apakah basis data yang digunakan adalah PostgreSQL. Jika benar, sistem akan menjalankan perintah SQL untuk membuat indeks HNSW bernama `lexicon_embedding_hnsw_idx` menggunakan metode pengukuran kemiripan `vector_cosine_ops` (Liu et al., 2026). Indeks ini berfungsi agar proses pencarian data yang paling mirip nantinya dapat berjalan jauh lebih cepat tanpa harus membandingkan satu per satu seluruh baris data.
 
 ```python
 # app/services/semantic_service.py (lanjutan generate_embeddings)
@@ -100,4 +100,4 @@ Tepat setelah seluruh vektor 1024 dimensi tersimpan di tabel `lexicons`, metode 
         return len(records_to_encode), total_with_emb, elapsed_ms
 ```
 
-Untuk menjalankan tahap *data embedding* secara terpisah melalui baris perintah, disediakan titik masuk `app/db/embed.py` yang menginisialisasi ekstensi `pgvector`, membuka sesi `SessionLocal`, serta memanggil `semantic_service.generate_embeddings(session, force=force_flag)` dengan dukungan argumen `--force` apabila diperlukan penyematan ulang seluruh korpus.
+Agar proses *data embedding* ini dapat dijalankan secara terpisah melalui terminal (*command line*), disediakan skrip `app/db/embed.py`. Skrip ini bertugas memastikan ekstensi `pgvector` sudah aktif, membuka koneksi basis data melalui `SessionLocal`, lalu menjalankan fungsi `semantic_service.generate_embeddings(session, force=force_flag)`. Pengguna juga dapat menambahkan opsi `--force` saat menjalankan perintah apabila ingin menghitung dan menyimpan ulang vektor untuk seluruh data yang sudah ada.

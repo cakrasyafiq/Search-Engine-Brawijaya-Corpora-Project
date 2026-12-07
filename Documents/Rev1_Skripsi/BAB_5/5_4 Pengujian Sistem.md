@@ -1,11 +1,10 @@
 ## 5.4 Pengujian Sistem
 
-Implementasi pengujian sistem mencakup layanan penelusuran untuk ketiga metode lokal (BM25, BGE-M3, dan *Hybrid Retrieval*), optimasi bobot $\alpha$ melalui *grid search*, orkestrasi pengujian dan *warmup* beserta pencocokan *baseline* eksternal *BCP Lexical Search*, serta pemantauan beban komputasi secara *real-time*.
+Tahap pengujian sistem mencakup pembuatan layanan pencarian untuk tiga metode lokal (BM25, BGE-M3, dan *Hybrid Retrieval*), pencarian nilai bobot $\alpha$ terbaik melalui *grid search*, pelaksanaan pengujian sistem termasuk pemanasan (*warmup*) dan perbandingan dengan sistem pembanding *BCP Lexical Search*, serta pemantauan penggunaan sumber daya komputer secara langsung.
 
-### 5.4.1 Implementasi Layanan Penelusuran Tunggal dan *Hybrid*
+### 5.4.1 Implementasi Layanan Penelusuran BM25
 
-1. **Penelusuran BM25 (`BM25InvertedIndex.search` di `app/search/bm25_index.py`):**  
-   Kueri pengguna ditokenisasi dengan `tokenize(query)` dan disaring menjadi himpunan token unik (`set(query_tokens)`). Untuk setiap token yang terdapat di `self.postings`, sistem menghitung komponen skor Okapi BM25 terhadap masing-masing dokumen kandidat, menerapkan *exact match boost* ($\times 1{,}4$ jika `normalize_text(doc.term) == normalized_q`, atau $\times 1{,}15$ jika *substring*), lalu mengurutkan kandidat menurun dan memotong sebanyak `top_k`.
+Layanan pencarian BM25 diimplementasikan pada metode `BM25InvertedIndex.search` di berkas `app/search/bm25_index.py`. Saat pengguna memasukkan kata kunci pencarian, teks kueri dipecah menjadi kata-kata (token) menggunakan `tokenize(query)` dan diambil kata yang unik saja (`set(query_tokens)`). Untuk setiap kata yang ditemukan di dalam indeks (`self.postings`), sistem menghitung skor Okapi BM25 pada setiap dokumen yang cocok. Setelah itu, sistem memberi nilai tambah jika judul istilah dokumen persis sama dengan kueri ($\times 1{,}4$ jika `normalize_text(doc.term) == normalized_q`) atau mengandung kueri tersebut ($\times 1{,}15$). Terakhir, hasil diurutkan dari skor tertinggi ke terendah dan diambil sebanyak `top_k` dokumen teratas.
 
 ```python
 # app/search/bm25_index.py
@@ -29,8 +28,9 @@ Implementasi pengujian sistem mencakup layanan penelusuran untuk ketiga metode l
                 final_score *= 1.15
 ```
 
-2. **Penelusuran Semantik Padat BGE-M3 (`SemanticService.search` di `app/services/semantic_service.py`):**  
-   Kueri teks disandikan oleh `encode_query(query)` menjadi vektor 1024 dimensi ternormalisasi L2 (`normalize_embeddings=True`), kemudian dicocokkan langsung di PostgreSQL melalui `search_by_vector` menggunakan operator jarak kosinus `<=>` (`pgvector`) dan diurutkan menaik berdasarkan jarak terkecil (`ORDER BY embedding <=> CAST(:query_vec AS vector) ASC`).
+### 5.4.2 Implementasi Layanan Penelusuran Semantic Search
+
+Layanan pencarian semantik (*Semantic Search*) dengan model BGE-M3 diimplementasikan pada `SemanticService.search` di berkas `app/services/semantic_service.py`. Teks kueri dari pengguna diubah terlebih dahulu oleh `encode_query(query)` menjadi vektor 1024 dimensi yang sudah dinormalisasi L2 (`normalize_embeddings=True`). Vektor kueri tersebut kemudian dibandingkan langsung dengan vektor data di PostgreSQL melalui `search_by_vector` menggunakan operator jarak kosinus `<=>` dari `pgvector`. Hasil pencarian diurutkan dari jarak yang paling kecil atau paling mirip (`ORDER BY embedding <=> CAST(:query_vec AS vector) ASC`) dan dibatasi sebanyak `top_k`.
 
 ```python
 # app/services/semantic_service.py
@@ -46,8 +46,11 @@ Implementasi pengujian sistem mencakup layanan penelusuran untuk ketiga metode l
         rows = db.execute(text(" ".join(sql_parts)), {"query_vec": vec_str, "top_k": top_k, "min_sim": min_similarity}).fetchall()
 ```
 
-3. **Penelusuran *Hybrid Retrieval* (`app/services/hybrid_service.py`):**  
-   Fungsi `min_max_normalize(scores)` menyetarakan skala skor kedua jalur ke rentang $[0, 1]$, disertai penanganan *edge case* apabila masukan kosong atau seluruh skor kandidat identik (`max_val == min_val` menghasilkan `1.0` jika `max_val > 0.0`, atau `0.0` jika `<= 0.0`). Selanjutnya, `HybridService.search` memperluas *candidate pool* menjadi `max(top_k * 3, 50) = 50` dokumen pada jalur BM25 dan BGE-M3 secara terpisah, menormalkan keduanya per kueri, lalu menggabungkan gabungan kandidat (*candidate union*) dengan bobot $\alpha$ (`w_dense`) dan $1 - \alpha$ (`w_sparse`).
+### 5.4.3 Implementasi Layanan Penelusuran Hybrid Retrieval
+
+Layanan pencarian gabungan (*Hybrid Retrieval*) diimplementasikan di berkas `app/services/hybrid_service.py`. Karena skor dari BM25 dan BGE-M3 memiliki skala angka yang berbeda, fungsi `min_max_normalize(scores)` digunakan untuk menyamakan skala skor keduanya ke rentang $0$ sampai $1$. Fungsi ini juga menangani kondisi khusus, seperti saat data kosong atau semua nilai skor sama persis (`max_val == min_val` menghasilkan `1.0` jika `max_val > 0.0`, atau `0.0` jika `<= 0.0`).
+
+Selanjutnya, metode `HybridService.search` mengambil daftar kandidat yang lebih banyak dari masing-masing metode, yaitu `max(top_k * 3, 50) = 50` dokumen dari BM25 dan 50 dokumen dari BGE-M3 secara terpisah. Skor dari kedua metode tersebut dinormalisasi untuk setiap kueri, lalu digabungkan menjadi satu daftar kandidat menggunakan bobot $\alpha$ (`w_dense`) untuk BGE-M3 dan $1 - \alpha$ (`w_sparse`) untuk BM25.
 
 ```python
 # app/services/hybrid_service.py
@@ -78,9 +81,9 @@ def min_max_normalize(scores: Dict[int, float]) -> Dict[int, float]:
         fused_items.sort(key=lambda x: x[1], reverse=True)
 ```
 
-### 5.4.2 Implementasi *Grid Search* Parameter $\alpha$
+### 5.4.4 Implementasi Grid Search Parameter $\alpha$
 
-Pencarian parameter $\alpha$ diimplementasikan pada kelas `AlphaOptimizer` di `evaluation/alpha_optimizer.py`. Untuk menghemat komputasi selama penyetelan pada 15 kueri `validation_set.csv`, metode `optimize` melakukan pra-pengambilan (*pre-retrieval*) sebanyak `candidate_pool = max(k * 3, 50)` kandidat beserta normalisasi Min-Max satu kali per kueri validasi, kemudian menyapu 21 titik $\alpha \in [0{,}00, 1{,}00]$ dengan interval `alpha_step = 0.05` berdasarkan metrik utama `NDCG@5`.
+Pencarian nilai bobot $\alpha$ terbaik dilakukan oleh kelas `AlphaOptimizer` di berkas `evaluation/alpha_optimizer.py`. Agar proses pengujian pada 15 kueri di `validation_set.csv` lebih cepat dan tidak mengulang pencarian dari awal, metode `optimize` mengambil `candidate_pool = max(k * 3, 50)` kandidat beserta hasil normalisasi Min-Max cukup satu kali untuk setiap kueri. Setelah itu, sistem mencoba 21 nilai $\alpha$ dari `0.00` hingga `1.00` dengan selisih `alpha_step = 0.05`, lalu menilai hasilnya menggunakan metrik utama `NDCG@5`.
 
 ```python
 # evaluation/alpha_optimizer.py
@@ -101,11 +104,11 @@ Pencarian parameter $\alpha$ diimplementasikan pada kelas `AlphaOptimizer` di `e
                 retrieved_terms = [item[0] for item in fused[: self.k]]
 ```
 
-Sesuai penetapan pada analisis validasi (Subbab 6.1), konfigurasi $\alpha = 0{,}60$ ($w_{\text{dense}} = 0{,}60$; $w_{\text{sparse}} = 0{,}40$) ditetapkan sebagai konfigurasi representatif *Hybrid Retrieval* dalam pengujian komparatif pada `test_set.csv` melalui orkestrasi `Run_scripts/run_evaluation.py` (`evaluator.evaluate_method(method_name="Hybrid Search", ..., alpha=0.60)`).
+Berdasarkan hasil validasi pada Subbab 6.1, nilai $\alpha = 0{,}60$ ($w_{\text{dense}} = 0{,}60$; $w_{\text{sparse}} = 0{,}40$) dipilih sebagai pengaturan utama *Hybrid Retrieval*. Pengaturan ini kemudian dipakai untuk pengujian perbandingan pada `test_set.csv` melalui skrip `Run_scripts/run_evaluation.py` (`evaluator.evaluate_method(method_name="Hybrid Search", ..., alpha=0.60)`).
 
-### 5.4.3 Implementasi Orkestrasi Pengujian dan *Warmup*
+### 5.4.5 Implementasi Pengujian
 
-Orkestrasi pengujian diimplementasikan melalui kelas `SearchEvaluator` di `evaluation/evaluator.py` dan skrip pelaksana `Run_scripts/run_evaluation.py`. Pada setiap metode lokal (`BM25`, `BGE-M3`, dan `Hybrid Search`), metode `evaluate_method` memastikan indeks dan model telah termuat di memori, mengeksekusi satu kali `"warmup query"` sebelum pemantauan dimulai untuk mengeliminasi bias *cold-start*, lalu mengiterasi seluruh 60 kueri pada `test_set.csv` pada cutoff $k = 5$ sambil mengukur latensi tiap kueri menggunakan `time.perf_counter()`.
+Proses pengujian dijalankan melalui kelas `SearchEvaluator` di berkas `evaluation/evaluator.py` dan skrip `Run_scripts/run_evaluation.py`. Untuk setiap metode lokal (`BM25`, `BGE-M3`, dan `Hybrid Search`), metode `evaluate_method` memastikan indeks dan model sudah siap di memori. Sebelum pengukuran dimulai, sistem menjalankan satu kali kueri pemanasan (`"warmup query"`) agar waktu muat awal (*cold-start*) tidak memengaruhi hasil pengukuran kecepatan. Setelah itu, sistem menjalankan seluruh 60 kueri dari `test_set.csv` dengan batas 5 hasil teratas ($k = 5$) sambil mencatat waktu proses tiap kueri menggunakan `time.perf_counter()`.
 
 ```python
 # evaluation/evaluator.py
@@ -135,14 +138,14 @@ Orkestrasi pengujian diimplementasikan melalui kelas `SearchEvaluator` di `evalu
             )
 ```
 
-Untuk *baseline* eksternal *BCP Lexical Search*, metode `evaluate_external_bcp` membaca berkas CSV keluaran sistem produksi BCP (`query_id, response(k=5)`), melakukan pemetaan terstandar dengan `normalize_text` untuk menyelaraskan perbedaan kapitalisasi dan diakritik minor, sekaligus menghitung skor *strict character-exact* pada kamus `metadata` untuk transparansi pelaporan.
+Sementara itu, untuk sistem pembanding eksternal *BCP Lexical Search*, metode `evaluate_external_bcp` membaca berkas CSV hasil pencarian dari sistem BCP (`query_id, response(k=5)`). Teks hasil pencarian tersebut disamakan formatnya menggunakan `normalize_text` agar perbedaan huruf besar/kecil dan tanda baca minor tidak mengganggu pencocokan, sekaligus tetap menghitung skor kecocokan karakter persis (*strict character-exact*) pada `metadata` agar hasil laporan tetap transparan.
 
-### 5.4.4 Implementasi Pemantauan Sumber Daya (`ResourceMonitor`)
+### 5.4.6 Implementasi Pemantauan Sumber Daya
 
-Pemantauan beban komputasi direalisasikan pada `evaluation/resource_monitor.py` melalui tiga komponen:
-1. **`ResourceSampler`**: menjalankan *background daemon thread* dengan interval pencuplikan `0.05` detik untuk merekam persentase CPU proses dan sistem serta memori RAM RSS (`self.proc.memory_info().rss`) melalui `psutil`, serta utilisasi GPU dan pemakaian VRAM (MiB) melalui pemanggilan `nvidia-smi`.
-2. **`StorageAuditor`**: mengaudit ukuran berkas `bm25_index.pkl`, total ukuran folder *cache* bobot `BAAI/bge-m3` di direktori Hugging Face, serta ukuran kolom vektor `embedding` dan total tabel `lexicons` di PostgreSQL (`sum(pg_column_size(embedding))` dan `pg_total_relation_size('lexicons')`).
-3. **`ResourceMonitor`**: menghentikan *thread* pencuplikan setelah 60 kueri selesai dieksekusi, lalu menghitung ringkasan statistik latensi (`LatencySummary`: *mean*, *median*, P95, P99, *min*, *max*, *std*, *total time*, dan QPS) beserta puncak/delta RAM, CPU, GPU, dan *storage footprint* ke dalam objek `ResourceProfile`.
+Pemantauan penggunaan sumber daya komputer selama pengujian dilakukan oleh berkas `evaluation/resource_monitor.py` melalui tiga bagian utama:
+1. **`ResourceSampler`**: mencatat penggunaan sumber daya di latar belakang setiap `0.05` detik. Bagian ini merekam persentase pemakaian CPU dan memori RAM (`self.proc.memory_info().rss`) menggunakan pustaka `psutil`, serta penggunaan GPU dan memori VRAM (MiB) melalui perintah `nvidia-smi`.
+2. **`StorageAuditor`**: memeriksa ukuran penyimpanan yang dipakai oleh sistem, meliputi ukuran berkas `bm25_index.pkl`, ukuran folder *cache* model `BAAI/bge-m3` di direktori Hugging Face, serta ukuran kolom vektor `embedding` dan total tabel `lexicons` di PostgreSQL (`sum(pg_column_size(embedding))` dan `pg_total_relation_size('lexicons')`).
+3. **`ResourceMonitor`**: menghentikan pencatatan latar belakang setelah seluruh 60 kueri selesai dijalankan, lalu merangkum statistik waktu proses (`LatencySummary`: rata-rata, median, P95, P99, nilai terendah, nilai tertinggi, standar deviasi, total waktu, dan QPS) bersama data pemakaian RAM, CPU, GPU, dan ruang penyimpanan ke dalam objek `ResourceProfile`.
 
 ```python
 # evaluation/resource_monitor.py

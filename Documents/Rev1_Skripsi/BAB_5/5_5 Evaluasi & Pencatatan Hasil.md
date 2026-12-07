@@ -1,14 +1,12 @@
 ## 5.5 Evaluasi & Pencatatan Hasil
 
-Tahap terakhir dalam alur implementasi perangkat lunak adalah penghitungan metrik efektivitas temu balik informasi (*information retrieval*) serta ekspor otomatis seluruh keluaran eksperimen ke dalam format terstruktur untuk kebutuhan analisis pada Bab VI.
+Tahap terakhir dalam implementasi sistem adalah menghitung nilai kinerja pencarian (*information retrieval*) dan menyimpan seluruh hasil pengujian secara otomatis agar mudah dianalisis pada Bab VI.
 
 ### 5.5.1 Implementasi Metrik Evaluasi *Information Retrieval*
 
-Seluruh metrik evaluasi pada kedalaman pemeringkatan $k = 5$ diimplementasikan pada modul `evaluation/metrics.py` menggunakan fungsi-fungsi murni (*pure functions*) yang beroperasi pada urutan istilah hasil temu balik (`retrieved_terms`) dan kamus label relevansi *ground truth* (`ground_truth` dengan label `1` atau `2`):
+Seluruh perhitungan metrik evaluasi untuk 5 hasil teratas ($k = 5$) ditulis di berkas `evaluation/metrics.py`. Fungsi-fungsi ini membandingkan daftar istilah hasil pencarian (`retrieved_terms`) dengan kunci jawaban relevansi (`ground_truth` bernilai `1` atau `2`). Fungsi `precision_at_k` dan `recall_at_k` menghitung seberapa banyak dokumen relevan ($\text{rel} \ge 1$) di dalam $k$ hasil teratas, lalu membaginya dengan $k$ untuk *Precision@5* atau dengan total dokumen relevan pada kunci jawaban untuk *Recall@5*. Selanjutnya, `reciprocal_rank` mengukur seberapa cepat dokumen relevan pertama muncul melalui nilai $\frac{1}{\text{rank}}$ pada urutan $1 \dots k$ (atau $0{,}0$ jika tidak ada yang relevan), sedangkan `dcg_at_k`, `idcg_at_k`, dan `ndcg_at_k` menghitung *Discounted Cumulative Gain* (DCG) dengan bobot $(2^{\text{rel}_i} - 1)$ dibagi $\log_2(i + 1)$ lalu membandingkannya dengan skor terbaik (*IDCG@K*).
 
-1. **`precision_at_k` dan `recall_at_k`:** Menghitung proporsi dokumen relevan ($\text{rel} \ge 1$) pada $k$ peringkat teratas, masing-masing dibagi terhadap $k$ (untuk *Precision@5*) atau terhadap total seluruh dokumen relevan yang terdaftar pada *ground truth* kueri terkait (untuk *Recall@5*).
-2. **`reciprocal_rank`:** Mengembalikan nilai $\frac{1}{\text{rank}}$ dari dokumen relevan pertama yang ditemukan pada rentang $1 \dots k$, atau $0{,}0$ apabila tidak ada dokumen relevan di dalam Top-K.
-3. **`dcg_at_k`, `idcg_at_k`, dan `ndcg_at_k`:** Menghitung *Discounted Cumulative Gain* dengan *exponential gain* $(2^{\text{rel}_i} - 1)$ yang didiskon oleh $\log_2(i + 1)$, kemudian menormalisasikannya terhadap skor ideal *IDCG@K* yang diperoleh dari pengurutan menurun nilai relevansi *ground truth*.
+Hasil keempat metrik dan waktu proses setiap kueri kemudian digabungkan oleh fungsi `compute_query_metrics` ke dalam `QueryEvaluationResult` (dibulatkan 4 angka di belakang koma untuk metrik, dan 3 angka di belakang koma untuk waktu proses dalam milidetik). Setelah itu, `aggregate_metrics` menghitung nilai rata-rata (`AggregatedMetrics`) untuk keseluruhan **60 kueri** serta rata-rata per jenis kueri (`Query_type`), yaitu **20 *Exact term***, **20 *Conceptual***, dan **20 *Mixed***.
 
 ```python
 # evaluation/metrics.py
@@ -48,15 +46,9 @@ def ndcg_at_k(retrieved_terms: Sequence[str], ground_truth: Dict[str, int], k: i
     return dcg_at_k(retrieved_terms, ground_truth, k=k) / idcg
 ```
 
-Fungsi `compute_query_metrics` membungkus hasil keempat metrik beserta latensi per kueri ke dalam *dataclass* `QueryEvaluationResult` (dibulatkan ke 4 angka desimal untuk metrik IR dan 3 angka desimal untuk latensi milidetik). Selanjutnya, `aggregate_metrics` menghitung rata-rata makro (`AggregatedMetrics`) secara keseluruhan (**60 kueri**) maupun tersegmen untuk masing-masing kategori `Query_type` (**20 *Exact term***, **20 *Conceptual***, dan **20 *Mixed***).
-
 ### 5.5.2 Implementasi Pencatatan dan Ekspor Hasil (`ReportGenerator`)
 
-Pelaporan dan penyimpanan seluruh hasil eksperimen secara otomatis diimplementasikan melalui kelas `ReportGenerator` pada `evaluation/report.py` dengan tiga metode keluaran:
-
-1. **`print_terminal_summary`:** Mencetak tabel ringkasan metrik keseluruhan, tabel tersegmen berdasarkan tipe kueri, serta tabel beban komputasi langsung ke *standard output* segera setelah pengujian selesai.
-2. **`export_csv_and_json`:** Mengekspor rekapitulasi agregat seluruh metode ke dalam berkas `test_evaluation_results.csv` dan `test_evaluation_results.json`, serta mengekspor rincian skor dan daftar Top-5 dari setiap kueri uji untuk masing-masing metode ke berkas `per_query_results.csv`.
-3. **`generate_markdown_report`:** Menyusun dokumen laporan komprehensif `evaluation_report.md` yang memadukan ringkasan eksekutif, tabel metrik keseluruhan dan per segmen, persentase peningkatan relatif (*relative gains*) terhadap *baseline* *BCP Lexical Search*, profil latensi/CPU/GPU/RAM/penyimpanan, serta hasil *grid search* parameter $\alpha$ dari `alpha_tuning_results.csv`/`.json`.
+Penyimpanan hasil pengujian secara otomatis dilakukan oleh kelas `ReportGenerator` di berkas `evaluation/report.py` melalui metode `export_csv_and_json`. Metode ini menyimpan ringkasan hasil semua metode ke dalam berkas `test_evaluation_results.csv` dan `test_evaluation_results.json`, serta menyimpan rincian skor dan daftar 5 hasil teratas dari setiap kueri ke berkas `per_query_results.csv` di folder `Dataset/Evaluation/results/exp_3/` sebagai sumber data untuk pembahasan pada Bab VI.
 
 ```python
 # evaluation/report.py (potongan export_csv_and_json)
@@ -86,5 +78,3 @@ Pelaporan dan penyimpanan seluruh hasil eksperimen secara otomatis diimplementas
                     "latency_ms": "" if qr.latency_ms is None else qr.latency_ms,
                 })
 ```
-
-Seluruh artefak keluaran dari eksekusi eksperimen akhir tersimpan rapi pada direktori `Dataset/Evaluation/results/exp_3/` (meliputi `evaluation_report.md`, `alpha_tuning_results.csv`, `alpha_tuning_results.json`, `test_evaluation_results.csv`, `test_evaluation_results.json`, dan `per_query_results.csv`) yang menjadi sumber data empiris bagi pemaparan dan pembahasan pada Bab VI.

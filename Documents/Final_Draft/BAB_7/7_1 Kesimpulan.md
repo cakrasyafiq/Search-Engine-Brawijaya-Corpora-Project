@@ -1,0 +1,7 @@
+## 7.1 Kesimpulan
+
+Terkait kualitas pencarian, ketiga metode yang diuji lebih baik daripada sistem pencarian BCP. BGE-M3 meraih nilai keseluruhan tertinggi dan paling unggul pada kueri *conceptual*. BM25 memiliki skor keseluruhan NDCG@5 = 0,7079 dan paling kuat pada kueri *Exact term*, namun lemah pada kueri *Conceptual*. Sementara itu, *Hybrid Retrieval* mendapatkan NDCG@5 = 0,8163 dan unggul pada kueri *Mixed*. Meskipun demikian, skor pada kueri *conceptual* tertahan di 0,7142 akibat bobot tetap $\alpha$ dan efek *lexical noise amplification* dari normalisasi Min-Max.
+
+Terkait beban komputasi, BM25 jauh lebih ringan dan cepat dengan waktu proses rata-rata 0,22 ms, waktu pembuatan indeks 167,22 ms, ruang penyimpanan 0,33 MB, tambahan RAM +0,03 MB, dan tanpa ketergantungan GPU. Sebaliknya, BGE-M3 dan *Hybrid Retrieval* membutuhkan ruang penyimpanan sekitar 4,25 GiB, RAM sekitar 1,93 GB, waktu pembuatan vektor dan indeks HNSW sekitar 301 detik di CPU. Waktu proses pada BGE-M3 dan *hybrid search* juga memiliki rata-rata 198,24 ms. Waktu ini masih tergolong cepat, tetapi jauh lebih lambat bila dibandingkan dengan BM25.
+
+Terkait rekomendasi metode untuk Brawijaya Corpora, BGE-M3 dengan `pgvector` dipilih sebagai rekomendasi utama karena memberikan akurasi tertinggi, lebih cepat dari *Hybrid*, dan cukup dikelola dalam satu basis data PostgreSQL 16. Apabila server memiliki keterbatasan ruang penyimpanan atau memori, BM25 *multi-field* direkomendasikan sebagai pengganti langsung yang sangat ringan dengan peningkatan akurasi +173,4% di atas sistem saat ini.

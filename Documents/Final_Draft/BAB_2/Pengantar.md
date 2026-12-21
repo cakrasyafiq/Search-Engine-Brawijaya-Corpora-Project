@@ -1,0 +1,3 @@
+# BAB 2 LANDASAN KEPUSTAKAAN
+
+Bab II ini memaparkan landasan teori yang mendasari studi komparatif *information retrieval* pada sistem Brawijaya Corpora. Pembahasan diawali dengan tinjauan karakteristik korpus dan struktur data leksikon budaya. Pembahasan selanjutnya adalah dengan konsep dasar *information retrieval* serta fenomena *vocabulary mismatch* yang menjadi tantangan. Selanjutnya, bab ini menguraikan tiga metode IR yang dikaji, yaitu pencarian berbasis kata kunci atau *keyword-based search*, pencarian semantik dengan *dense retrieval*, serta pendekatan *hybrid retrieval*. Terakhir, terdapat kerangka evaluasi performa untuk mengukur efektivitas dan efisiensi komputasi dari masing-masing pendekatan yang diuji.

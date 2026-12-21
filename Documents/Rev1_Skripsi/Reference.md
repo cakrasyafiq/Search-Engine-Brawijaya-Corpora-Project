@@ -2,15 +2,19 @@ Ahluwalia, A., Sutradhar, B., Ghosh, K., Yadav, I., Sheetal, A., & Patil, P. (20
 
 Arabzadeh, N., Yan, X., & Clarke, C. L. (2021). Predicting Efficiency/Effectiveness Trade-offs for Dense vs. Sparse Retrieval Strategy Selection. In *Proceedings of the 30th ACM International Conference on Information & Knowledge Management (CIKM '21)* (pp. 2862–2866). ACM. https://doi.org/10.48550/arXiv.2109.10739
 
+Bi, R. (2025). An adaptive semantic retrieval framework for digital libraries integrating graph neural networks, ontology, and user behavior. *Scientific Reports*, 15, 40528. https://doi.org/10.1038/s41598-025-24276-1
+
 Bruch, S., Gai, S., & Ingber, A. (2023). An Analysis of Fusion Functions for Hybrid Retrieval. *ACM Transactions on Information Systems (TOIS)*, 42(1), 1–35. https://doi.org/10.1145/3596512
 
 Chen, J., Xiao, S., Zhang, P., Luo, K., Lian, D., & Liu, Z. (2024). BGE M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation. In *Findings of the Association for Computational Linguistics: ACL 2024* (pp. 2318–2335). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.findings-acl.137
 
 Feng, F., Yang, Y., Cer, D., Arivazhagan, N., & Wang, W. (2022). Language-agnostic BERT Sentence Embedding. In *Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 878–891). Association for Computational Linguistics. https://doi.org/10.18653/v1/2022.acl-long.62
 
-Fitzgerald, K. A., de la Harpe, A. C., Uys, C. S., & Bytheway, A. J. (2021). Information retrieval: Solving mismatching vocabulary in closed document collections. *South African Journal of Libraries and Information Science*, 87(2), 42–54. https://doi.org/10.7553/87-2-1926
+Fitzgerald, K. A., de la Harpe, A. C., Uys, C. S., & Bytheway, A. J. (2021). Information retrieval: Solving mismatching vocabulary in closed document collections. *South African Journal of Libraries and Information Science*, 87(2), 42–54. https://doi.org/10.7553/87-2-2106
 
 Formal, T., Piwowarski, B., & Clinchant, S. (2021). SPLADE: Sparse Lexical and Expansion Model for First Stage Ranking. In *Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval* (pp. 2288–2292). ACM. https://doi.org/10.1145/3404835.3463098
+
+Furnas, G. W., Landauer, T. K., Gomez, L. M., & Dumais, S. T. (1987). The Vocabulary Problem in Human-System Communication. *Communications of the ACM*, 30(11), 964–971. https://doi.org/10.1145/32206.32212
 
 Hambarde, K., & Proença, H. (2023). Information Retrieval: Recent Advances and Beyond. *IEEE Access*, 11, 76581–76604. https://doi.org/10.1109/ACCESS.2023.3295776
 

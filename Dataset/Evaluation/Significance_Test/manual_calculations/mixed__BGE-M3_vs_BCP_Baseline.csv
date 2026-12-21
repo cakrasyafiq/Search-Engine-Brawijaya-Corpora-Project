@@ -1,0 +1,21 @@
+query_id,query_type,query_text,ndcg5_BGE-M3,ndcg5_BCP_Baseline,diff_d (A-B),abs_diff |d|,sign,rank,signed_rank,W_plus_contrib,W_minus_contrib
+Q-051,Mixed,mortar and pestle,1.0000,0.0000,+1.0000,1.0000,+,18.50,+18.50,18.50,0.00
+Q-052,Mixed,greet dance,0.8262,0.0000,+0.8262,0.8262,+,13.00,+13.00,13.00,0.00
+Q-053,Mixed,tiger crawl stance,0.8199,0.0000,+0.8199,0.8199,+,12.00,+12.00,12.00,0.00
+Q-054,Mixed,riddle in karo ritual,0.6094,0.0000,+0.6094,0.6094,+,3.00,+3.00,3.00,0.00
+Q-055,Mixed,largest instrument with bars and mallet,0.7521,0.0000,+0.7521,0.7521,+,8.50,+8.50,8.50,0.00
+Q-056,Mixed,wooden beam in javanese house ceiling,1.0000,0.0000,+1.0000,1.0000,+,18.50,+18.50,18.50,0.00
+Q-057,Mixed,bamboo carrier for kasada offerings,0.7960,0.0000,+0.7960,0.7960,+,11.00,+11.00,11.00,0.00
+Q-058,Mixed,small banana leaf box for offerings,0.7438,0.0000,+0.7438,0.7438,+,7.00,+7.00,7.00,0.00
+Q-059,Mixed,sacred smoke burner in tengger ritual,0.6342,0.0000,+0.6342,0.6342,+,4.00,+4.00,4.00,0.00
+Q-061,Mixed,bamboo horse toy in reog,0.3640,0.0000,+0.3640,0.3640,+,2.00,+2.00,2.00,0.00
+Q-063,Mixed,reog woodwind horn instrument,0.7521,0.0000,+0.7521,0.7521,+,8.50,+8.50,8.50,0.00
+Q-064,Mixed,music rhythm evaluation in reog dance,1.0000,0.0000,+1.0000,1.0000,+,18.50,+18.50,18.50,0.00
+Q-065,Mixed,water vessel by house doorway,1.0000,0.0000,+1.0000,1.0000,+,18.50,+18.50,18.50,0.00
+Q-066,Mixed,cooking area in javanese house,0.6577,0.0000,+0.6577,0.6577,+,5.00,+5.00,5.00,0.00
+Q-067,Mixed,woven bamboo room divider,0.8790,0.0000,+0.8790,0.8790,+,14.00,+14.00,14.00,0.00
+Q-069,Mixed,red mask villain king in panji story,0.2479,0.0000,+0.2479,0.2479,+,1.00,+1.00,1.00,0.00
+Q-072,Mixed,hand drum leading gamelan tempo,0.8904,0.0000,+0.8904,0.8904,+,15.50,+15.50,15.50,0.00
+Q-073,Mixed,large hanging gong ending gamelan cycle,0.8904,0.0000,+0.8904,0.8904,+,15.50,+15.50,15.50,0.00
+Q-074,Mixed,bowed string instrument in karawitan,0.7286,0.0000,+0.7286,0.7286,+,6.00,+6.00,6.00,0.00
+Q-075,Mixed,bamboo wind flute in gamelan,0.7939,0.0000,+0.7939,0.7939,+,10.00,+10.00,10.00,0.00

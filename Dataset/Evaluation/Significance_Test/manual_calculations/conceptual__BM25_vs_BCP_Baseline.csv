@@ -1,0 +1,21 @@
+query_id,query_type,query_text,ndcg5_BM25,ndcg5_BCP_Baseline,diff_d (A-B),abs_diff |d|,sign,rank,signed_rank,W_plus_contrib,W_minus_contrib
+Q-002,Conceptual,peacekeeping ritual,0.0000,0.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-003,Conceptual,Sacred site in the mountains,0.7003,0.0000,+0.7003,0.7003,+,8.50,+8.50,8.50,0.00
+Q-005,Conceptual,the nation in reog lore,0.2231,0.0000,+0.2231,0.2231,+,1.00,+1.00,1.00,0.00
+Q-006,Conceptual,magical whip,0.8790,0.0000,+0.8790,0.8790,+,12.00,+12.00,12.00,0.00
+Q-007,Conceptual,requesting a favor,0.0000,0.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-010,Conceptual,leader of wayang topeng,0.6052,0.0000,+0.6052,0.6052,+,6.00,+6.00,6.00,0.00
+Q-011,Conceptual,magical items,0.0000,0.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-012,Conceptual,javanese composter,0.0000,0.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-013,Conceptual,wife,0.0000,0.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-014,Conceptual,spiritual studies,0.8402,0.0000,+0.8402,0.8402,+,11.00,+11.00,11.00,0.00
+Q-015,Conceptual,masked general in reog,0.0000,0.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-016,Conceptual,flowers for rituals,0.7190,0.0000,+0.7190,0.7190,+,10.00,+10.00,10.00,0.00
+Q-017,Conceptual,ritual for giving birth,0.2809,0.0000,+0.2809,0.2809,+,2.00,+2.00,2.00,0.00
+Q-018,Conceptual,woman vocalist in karawitan,0.6864,0.0000,+0.6864,0.6864,+,7.00,+7.00,7.00,0.00
+Q-019,Conceptual,village creator,0.2832,0.0000,+0.2832,0.2832,+,3.00,+3.00,3.00,0.00
+Q-020,Conceptual,master warok,0.7003,0.0000,+0.7003,0.7003,+,8.50,+8.50,8.50,0.00
+Q-022,Conceptual,alcoholic beverage from tengger,0.3128,0.0000,+0.3128,0.3128,+,4.00,+4.00,4.00,0.00
+Q-023,Conceptual,wedding ceremony,0.5878,0.0000,+0.5878,0.5878,+,5.00,+5.00,5.00,0.00
+Q-024,Conceptual,powerfull person in reog,0.0000,0.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-025,Conceptual,javanese orchestra,0.0000,0.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00

@@ -1,0 +1,61 @@
+query_id,query_type,query_text,ndcg5_Hybrid_a0.60,ndcg5_BM25,diff_d (A-B),abs_diff |d|,sign,rank,signed_rank,W_plus_contrib,W_minus_contrib
+Q-002,Conceptual,peacekeeping ritual,0.7760,0.0000,+0.7760,0.7760,+,39.00,+39.00,39.00,0.00
+Q-003,Conceptual,Sacred site in the mountains,0.8305,0.7003,+0.1302,0.1302,+,16.00,+16.00,16.00,0.00
+Q-005,Conceptual,the nation in reog lore,0.7286,0.2231,+0.5055,0.5055,+,37.00,+37.00,37.00,0.00
+Q-006,Conceptual,magical whip,0.8473,0.8790,-0.0317,0.0317,-,4.00,-4.00,0.00,4.00
+Q-007,Conceptual,requesting a favor,0.2781,0.0000,+0.2781,0.2781,+,31.00,+31.00,31.00,0.00
+Q-010,Conceptual,leader of wayang topeng,0.7003,0.6052,+0.0951,0.0951,+,13.00,+13.00,13.00,0.00
+Q-011,Conceptual,magical items,0.6733,0.0000,+0.6733,0.6733,+,38.00,+38.00,38.00,0.00
+Q-012,Conceptual,javanese composter,1.0000,0.0000,+1.0000,1.0000,+,41.50,+41.50,41.50,0.00
+Q-013,Conceptual,wife,1.0000,0.0000,+1.0000,1.0000,+,41.50,+41.50,41.50,0.00
+Q-014,Conceptual,spiritual studies,0.8402,0.8402,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-015,Conceptual,masked general in reog,0.0000,0.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-016,Conceptual,flowers for rituals,0.7190,0.7190,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-017,Conceptual,ritual for giving birth,0.7262,0.2809,+0.4453,0.4453,+,36.00,+36.00,36.00,0.00
+Q-018,Conceptual,woman vocalist in karawitan,0.7438,0.6864,+0.0574,0.0574,+,8.00,+8.00,8.00,0.00
+Q-019,Conceptual,village creator,0.6577,0.2832,+0.3745,0.3745,+,34.00,+34.00,34.00,0.00
+Q-020,Conceptual,master warok,0.9726,0.7003,+0.2723,0.2723,+,30.00,+30.00,30.00,0.00
+Q-022,Conceptual,alcoholic beverage from tengger,0.7262,0.3128,+0.4134,0.4134,+,35.00,+35.00,35.00,0.00
+Q-023,Conceptual,wedding ceremony,0.8811,0.5878,+0.2933,0.2933,+,33.00,+33.00,33.00,0.00
+Q-024,Conceptual,powerfull person in reog,0.2576,0.0000,+0.2576,0.2576,+,28.00,+28.00,28.00,0.00
+Q-025,Conceptual,javanese orchestra,0.9260,0.0000,+0.9260,0.9260,+,40.00,+40.00,40.00,0.00
+Q-027,Exact term,Kasada,0.8305,1.0000,-0.1695,0.1695,-,22.00,-22.00,0.00,22.00
+Q-028,Exact term,Entas-entas,0.8790,1.0000,-0.1210,0.1210,-,15.00,-15.00,0.00,15.00
+Q-029,Exact term,Karo,0.9056,0.7673,+0.1383,0.1383,+,17.50,+17.50,17.50,0.00
+Q-030,Exact term,Meduduk,0.8262,1.0000,-0.1738,0.1738,-,23.50,-23.50,0.00,23.50
+Q-032,Exact term,Tampah,0.9639,1.0000,-0.0361,0.0361,-,5.00,-5.00,0.00,5.00
+Q-033,Exact term,Bantarangin,1.0000,1.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-035,Exact term,Klanasewandana,0.9806,1.0000,-0.0194,0.0194,-,2.00,-2.00,0.00,2.00
+Q-036,Exact term,Warok,0.9141,0.9141,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-037,Exact term,Reog Wengker,0.9726,1.0000,-0.0274,0.0274,-,3.00,-3.00,0.00,3.00
+Q-038,Exact term,Slametan,0.8262,1.0000,-0.1738,0.1738,-,23.50,-23.50,0.00,23.50
+Q-040,Exact term,Lumpang,1.0000,1.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-041,Exact term,Molo,0.9448,1.0000,-0.0552,0.0552,-,6.50,-6.50,0.00,6.50
+Q-042,Exact term,Blandar Penirat,0.7960,1.0000,-0.2040,0.2040,-,26.00,-26.00,0.00,26.00
+Q-043,Exact term,Sunduk,0.9448,1.0000,-0.0552,0.0552,-,6.50,-6.50,0.00,6.50
+Q-045,Exact term,Topeng Malangan,1.0000,1.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-046,Exact term,Cerita Panji,1.0000,1.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-047,Exact term,Ngalam,1.0000,1.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-048,Exact term,Saron,0.9056,0.9752,-0.0696,0.0696,-,9.00,-9.00,0.00,9.00
+Q-049,Exact term,Karawitan,0.9904,1.0000,-0.0096,0.0096,-,1.00,-1.00,0.00,1.00
+Q-050,Exact term,Slendro,1.0000,1.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-051,Mixed,mortar and pestle,1.0000,1.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-052,Mixed,greet dance,0.8262,0.8262,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-053,Mixed,tiger crawl stance,0.8790,0.8790,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-054,Mixed,riddle in karo ritual,0.5616,0.7273,-0.1657,0.1657,-,20.00,-20.00,0.00,20.00
+Q-055,Mixed,largest instrument with bars and mallet,0.7960,0.7960,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-056,Mixed,wooden beam in javanese house ceiling,0.8208,0.6542,+0.1666,0.1666,+,21.00,+21.00,21.00,0.00
+Q-057,Mixed,bamboo carrier for kasada offerings,0.9056,0.7273,+0.1783,0.1783,+,25.00,+25.00,25.00,0.00
+Q-058,Mixed,small banana leaf box for offerings,0.9056,0.7960,+0.1096,0.1096,+,14.00,+14.00,14.00,0.00
+Q-059,Mixed,sacred smoke burner in tengger ritual,0.7960,0.6577,+0.1383,0.1383,+,17.50,+17.50,17.50,0.00
+Q-061,Mixed,bamboo horse toy in reog,0.4997,0.7673,-0.2676,0.2676,-,29.00,-29.00,0.00,29.00
+Q-063,Mixed,reog woodwind horn instrument,0.7521,0.6577,+0.0944,0.0944,+,11.50,+11.50,11.50,0.00
+Q-064,Mixed,music rhythm evaluation in reog dance,1.0000,1.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-065,Mixed,water vessel by house doorway,1.0000,1.0000,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-066,Mixed,cooking area in javanese house,0.6577,0.9465,-0.2888,0.2888,-,32.00,-32.00,0.00,32.00
+Q-067,Mixed,woven bamboo room divider,0.7262,0.7262,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-069,Mixed,red mask villain king in panji story,0.5681,0.7190,-0.1509,0.1509,-,19.00,-19.00,0.00,19.00
+Q-072,Mixed,hand drum leading gamelan tempo,0.9056,0.6864,+0.2192,0.2192,+,27.00,+27.00,27.00,0.00
+Q-073,Mixed,large hanging gong ending gamelan cycle,0.9056,1.0000,-0.0944,0.0944,-,11.50,-11.50,0.00,11.50
+Q-074,Mixed,bowed string instrument in karawitan,0.6864,0.6120,+0.0744,0.0744,+,10.00,+10.00,10.00,0.00
+Q-075,Mixed,bamboo wind flute in gamelan,0.8213,0.8213,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00

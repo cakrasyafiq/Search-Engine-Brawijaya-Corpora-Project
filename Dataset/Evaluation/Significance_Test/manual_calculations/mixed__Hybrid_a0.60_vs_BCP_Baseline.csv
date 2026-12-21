@@ -1,0 +1,21 @@
+query_id,query_type,query_text,ndcg5_Hybrid_a0.60,ndcg5_BCP_Baseline,diff_d (A-B),abs_diff |d|,sign,rank,signed_rank,W_plus_contrib,W_minus_contrib
+Q-051,Mixed,mortar and pestle,1.0000,0.0000,+1.0000,1.0000,+,19.00,+19.00,19.00,0.00
+Q-052,Mixed,greet dance,0.8262,0.0000,+0.8262,0.8262,+,12.00,+12.00,12.00,0.00
+Q-053,Mixed,tiger crawl stance,0.8790,0.0000,+0.8790,0.8790,+,13.00,+13.00,13.00,0.00
+Q-054,Mixed,riddle in karo ritual,0.5616,0.0000,+0.5616,0.5616,+,2.00,+2.00,2.00,0.00
+Q-055,Mixed,largest instrument with bars and mallet,0.7960,0.0000,+0.7960,0.7960,+,8.50,+8.50,8.50,0.00
+Q-056,Mixed,wooden beam in javanese house ceiling,0.8208,0.0000,+0.8208,0.8208,+,10.00,+10.00,10.00,0.00
+Q-057,Mixed,bamboo carrier for kasada offerings,0.9056,0.0000,+0.9056,0.9056,+,15.50,+15.50,15.50,0.00
+Q-058,Mixed,small banana leaf box for offerings,0.9056,0.0000,+0.9056,0.9056,+,15.50,+15.50,15.50,0.00
+Q-059,Mixed,sacred smoke burner in tengger ritual,0.7960,0.0000,+0.7960,0.7960,+,8.50,+8.50,8.50,0.00
+Q-061,Mixed,bamboo horse toy in reog,0.4997,0.0000,+0.4997,0.4997,+,1.00,+1.00,1.00,0.00
+Q-063,Mixed,reog woodwind horn instrument,0.7521,0.0000,+0.7521,0.7521,+,7.00,+7.00,7.00,0.00
+Q-064,Mixed,music rhythm evaluation in reog dance,1.0000,0.0000,+1.0000,1.0000,+,19.00,+19.00,19.00,0.00
+Q-065,Mixed,water vessel by house doorway,1.0000,0.0000,+1.0000,1.0000,+,19.00,+19.00,19.00,0.00
+Q-066,Mixed,cooking area in javanese house,0.6577,0.0000,+0.6577,0.6577,+,4.00,+4.00,4.00,0.00
+Q-067,Mixed,woven bamboo room divider,0.7262,0.0000,+0.7262,0.7262,+,6.00,+6.00,6.00,0.00
+Q-069,Mixed,red mask villain king in panji story,0.5681,0.0000,+0.5681,0.5681,+,3.00,+3.00,3.00,0.00
+Q-072,Mixed,hand drum leading gamelan tempo,0.9056,0.0000,+0.9056,0.9056,+,15.50,+15.50,15.50,0.00
+Q-073,Mixed,large hanging gong ending gamelan cycle,0.9056,0.0000,+0.9056,0.9056,+,15.50,+15.50,15.50,0.00
+Q-074,Mixed,bowed string instrument in karawitan,0.6864,0.0000,+0.6864,0.6864,+,5.00,+5.00,5.00,0.00
+Q-075,Mixed,bamboo wind flute in gamelan,0.8213,0.0000,+0.8213,0.8213,+,11.00,+11.00,11.00,0.00

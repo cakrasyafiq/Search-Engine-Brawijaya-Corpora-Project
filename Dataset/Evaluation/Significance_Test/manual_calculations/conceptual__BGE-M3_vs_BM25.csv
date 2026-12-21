@@ -1,0 +1,21 @@
+query_id,query_type,query_text,ndcg5_BGE-M3,ndcg5_BM25,diff_d (A-B),abs_diff |d|,sign,rank,signed_rank,W_plus_contrib,W_minus_contrib
+Q-002,Conceptual,peacekeeping ritual,0.8146,0.0000,+0.8146,0.8146,+,16.00,+16.00,16.00,0.00
+Q-003,Conceptual,Sacred site in the mountains,0.7262,0.7003,+0.0259,0.0259,+,1.00,+1.00,1.00,0.00
+Q-005,Conceptual,the nation in reog lore,0.9056,0.2231,+0.6825,0.6825,+,14.00,+14.00,14.00,0.00
+Q-006,Conceptual,magical whip,0.8473,0.8790,-0.0317,0.0317,-,2.00,-2.00,0.00,2.00
+Q-007,Conceptual,requesting a favor,0.5563,0.0000,+0.5563,0.5563,+,12.00,+12.00,12.00,0.00
+Q-010,Conceptual,leader of wayang topeng,0.8473,0.6052,+0.2421,0.2421,+,5.00,+5.00,5.00,0.00
+Q-011,Conceptual,magical items,0.6733,0.0000,+0.6733,0.6733,+,13.00,+13.00,13.00,0.00
+Q-012,Conceptual,javanese composter,1.0000,0.0000,+1.0000,1.0000,+,18.50,+18.50,18.50,0.00
+Q-013,Conceptual,wife,1.0000,0.0000,+1.0000,1.0000,+,18.50,+18.50,18.50,0.00
+Q-014,Conceptual,spiritual studies,0.8402,0.8402,+0.0000,0.0000,0 (Seri - Dikeluarkan),,,0.00,0.00
+Q-015,Conceptual,masked general in reog,0.4582,0.0000,+0.4582,0.4582,+,10.00,+10.00,10.00,0.00
+Q-016,Conceptual,flowers for rituals,0.6342,0.7190,-0.0848,0.0848,-,3.00,-3.00,0.00,3.00
+Q-017,Conceptual,ritual for giving birth,0.8199,0.2809,+0.5390,0.5390,+,11.00,+11.00,11.00,0.00
+Q-018,Conceptual,woman vocalist in karawitan,0.9056,0.6864,+0.2192,0.2192,+,4.00,+4.00,4.00,0.00
+Q-019,Conceptual,village creator,0.6577,0.2832,+0.3745,0.3745,+,7.00,+7.00,7.00,0.00
+Q-020,Conceptual,master warok,0.9515,0.7003,+0.2512,0.2512,+,6.00,+6.00,6.00,0.00
+Q-022,Conceptual,alcoholic beverage from tengger,0.7262,0.3128,+0.4134,0.4134,+,9.00,+9.00,9.00,0.00
+Q-023,Conceptual,wedding ceremony,0.9925,0.5878,+0.4047,0.4047,+,8.00,+8.00,8.00,0.00
+Q-024,Conceptual,powerfull person in reog,0.7370,0.0000,+0.7370,0.7370,+,15.00,+15.00,15.00,0.00
+Q-025,Conceptual,javanese orchestra,0.9260,0.0000,+0.9260,0.9260,+,17.00,+17.00,17.00,0.00

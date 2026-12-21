@@ -4,15 +4,16 @@ Berdasarkan gabungan hasil evaluasi kualitas pencarian, beban komputasi, dan ana
 
 Tabel 10. Matriks komparasi efektivitas dan efisiensi metode IR
 
-| Kriteria Evaluasi | *BCP Baseline* | BM25 (*Multi-Field*) | BGE-M3 (*Dense*) | *Hybrid* ($\alpha = 0{,}60$) |
+| Kriteria Evaluasi | BCP | BM25 | BGE-M3 | *Hybrid* |
 | :--- | :---: | :---: | :---: | :---: |
-| Keseluruhan (NDCG@5 / MRR) | 0,2589 / 0,3250 | 0,7079 / 0,8033 | **0,8239 / 0,9514** | 0,8163 / 0,9444 |
-| *Exact Term* (NDCG@5) | 0,7767 | **0,9828** | 0,9016 | 0,9340 |
-| *Conceptual* (NDCG@5) | 0,0000 | 0,3409 | **0,8010** | 0,7142 |
-| *Mixed* (NDCG@5) | 0,0000 | 0,8000 | 0,7693 | **0,8007** |
-| Kegagalan Total (*Zero* NDCG@5) | 40 / 60 kueri | 8 / 60 kueri | **0 / 60 kueri** | 1 / 60 kueri |
-| Latensi Rata-rata / QPS | Eksternal | **0,22 ms / 4.593,09** | 198,24 ms / 5,04 | 203,34 ms / 4,92 |
-| Penyimpanan & Memori | DB Eksisting | **0,33 MB / +0,03 MB** | 4,25 GiB / ~1,9 GB | 4,25 GiB / ~1,9 GB |
+| Overall NDCG@5 | 0,2589 | 0,7079 | **0,8239** | 0,8163 |
+| *Exact Term* NDCG@5 | 0,7767 | **0,9828** | 0,9016 | 0,9340 |
+| *Conceptual* NDCG@5 | 0,0000 | 0,3409 | **0,8010** | 0,7142 |
+| *Mixed* NDCG@5 | 0,0000 | 0,8000 | 0,7693 | **0,8007** |
+| Kegagalan Total | 40 / 60 kueri | 8 / 60 kueri | **0 / 60 kueri** | 1 / 60 kueri |
+| Latensi | Eksternal | **0,22 ms** | 198,24 ms | 203,34 ms |
+| Penyimpanan | - | **0,33 MB** | 4,25 GiB | 4,25 GiB |
+| Memori | - | **+0,03 MB** | 1,9 GB | 1,9 GB |
 
 Berdasarkan Tabel 10, pemilihan metode pencarian bagi Brawijaya Corpora Project dirumuskan ke dalam dua rekomendasi sesuai prioritas kebutuhan sistem. Sebagai **rekomendasi utama** bagi sistem yang mengutamakan ketepatan pencarian terbaik, metode *dense retrieval* menggunakan BGE-M3 dengan `pgvector` (HNSW) ditetapkan sebagai pilihan terbaik. BGE-M3 meraih skor keseluruhan tertinggi tanpa kegagalan total serta unggul signifikan dalam memahami kueri *conceptual*, sehingga sangat membantu masyarakat umum, mahasiswa, dan peneliti yang mencari makna budaya tanpa mengetahui istilah daerahnya, sambil tetap akurat pada kueri *exact term* (0,9016) dan *mixed* (0,7693). Dibandingkan *hybrid retrieval*, BGE-M3 tunggal lebih unggul secara keseluruhan, lebih cepat, dan lebih sederhana untuk diimplementasikan karena cukup dikelola dalam satu basis data PostgreSQL 16 selama server menyediakan ruang disk minimal 5 GB dan tambahan RAM 2–4 GB.
 

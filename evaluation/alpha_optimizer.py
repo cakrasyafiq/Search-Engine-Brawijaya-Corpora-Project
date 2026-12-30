@@ -8,7 +8,6 @@ from sqlalchemy.orm import Session
 
 from app.services.search_service import search_service
 from app.services.semantic_service import semantic_service
-from app.services.bge_sparse_service import bge_sparse_service
 from app.services.hybrid_service import min_max_normalize
 from evaluation.dataset import EvaluationDataset, EvaluationQuery
 from evaluation.metrics import (
@@ -64,13 +63,11 @@ class AlphaOptimizer:
         val_dataset: EvaluationDataset,
         k: int = 5,
         alpha_step: float = 0.05,
-        sparse_mode: str = "bm25",
     ):
         self.db = db
         self.val_dataset = val_dataset
         self.k = k
         self.alpha_step = alpha_step
-        self.sparse_mode = sparse_mode
 
         # Candidate pool for fusion
         self.candidate_pool = max(k * 3, 50)
@@ -86,7 +83,7 @@ class AlphaOptimizer:
         Returns (optimal_alpha, records).
         """
         logger.info(
-            f"Starting Alpha Optimization ({self.sparse_mode}) on {len(self.val_dataset)} validation queries..."
+            f"Starting Alpha Optimization (BM25 + BGE-M3) on {len(self.val_dataset)} validation queries..."
         )
 
         # 1. Pre-retrieve sparse and dense candidates for each validation query
@@ -94,23 +91,13 @@ class AlphaOptimizer:
 
         # Warm up semantic service
         _ = semantic_service.get_model()
-        if self.sparse_mode == "bge_sparse" and not bge_sparse_service.is_ready:
-            bge_sparse_service.initialize(self.db)
 
         for q in self.val_dataset.queries:
-            if self.sparse_mode == "bge_sparse":
-                sparse_res = bge_sparse_service.search(
-                    query=q.query_text,
-                    top_k=self.candidate_pool,
-                    min_score=0.0,
-                    db=self.db,
-                )
-            else:
-                sparse_res = search_service.search(
-                    query=q.query_text,
-                    top_k=self.candidate_pool,
-                    min_score=0.0,
-                )
+            sparse_res = search_service.search(
+                query=q.query_text,
+                top_k=self.candidate_pool,
+                min_score=0.0,
+            )
             bm25_scores = {r.document.id: float(r.score) for r in sparse_res}
             id_to_term = {r.document.id: r.document.term for r in sparse_res}
 
